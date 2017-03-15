@@ -44,7 +44,7 @@ As for the development process, we are going to use an Agile approach, for being
 
 ### Product Distribution
 
-for the product distribution we use [https://www.heroku.com/](Heroku)
+for the product distribution we use [Heroku](https://www.heroku.com/)
 
 ### Version Control
 ![git](http://www.molecularecologist.com/wp-content/uploads/2013/11/github-logo.jpg)
