@@ -37,6 +37,7 @@ As for the development process, we are going to use an Agile approach, for being
 ### Tools
 
 ### Development Enviroment
+visual studio code, angular2.
 
 ### Product Distribution
 
