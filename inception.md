@@ -15,7 +15,7 @@ As for the development process, we are going to use an Agile approach, for being
 ### Tools
 
 ### Version Control
-![githup](https://www.google.co.il/imgres?imgurl=https%3A%2F%2Fjitpack.io%2Fw%2Fimg%2Fgithub-logo.png&imgrefurl=https%3A%2F%2Fjitpack.io%2F&docid=LtewJJcE1rXeQM&tbnid=qyoWcXXktm9_0M%3A&vet=1&w=573&h=248&bih=710&biw=1536&q=github&ved=0ahUKEwitrtOkm9jSAhVItxQKHeB0CicQMwgiKAgwCA&iact=mrc&uact=8)
+![git](https://camo.githubusercontent.com/f54f25f3fe7db2df80395bd8459c344f9678870f/687474703a2f2f6c6f677a2e696f2f77702d636f6e74656e742f75706c6f6164732f323031362f30332f6769746875622e706e67)
 ### Initial Architecture
 
 
