@@ -6,6 +6,10 @@ As for the development process, we are going to use an Agile approach, for being
 
 ### Initial Features List
 
+* User Create and Edit, per Role in the Organization.
+* Create and Edit Report for each Child.
+* Creating Statistic Reports for each Paremters.
+
 ### Initial Planning
 
 |    |       Task       | Estimated Time  |   
