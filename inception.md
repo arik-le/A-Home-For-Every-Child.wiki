@@ -22,7 +22,7 @@ As for the development process, we are going to use an Agile approach, for being
 | 10   | Product Launch and Presentation |        1 day         |
 ### Risk Management
 
-|   | risk  |  type | might cause | Dealing with risk |  probability | Severity | resluts |
+|   | Risk  |  Type | Might cause | Treatment |  Probability | Severity | Results |
 |---|---|---|---|---|---|---|---|
 | 1 |  Failure to comply with the schedule of application programming | development  |  Unhappy customers,fail to accomplish our target to help children at risk , non-establishment of the application | Good planning of the schedule with the recommendations of the lecturers | 2 | 4 | 8 |
 | 2 |  The application requires more resources.  | development  | Part of the the interfaces of the application may not exist | Check data resources we have in the course compare to requirements the organization | 2 | 3 | 6 |
