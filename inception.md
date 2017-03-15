@@ -35,6 +35,8 @@ As for the development process, we are going to use an Agile approach, for being
 ## Development
 
 ### Tools
+![AngularJ](http://helpacoder.com/wp-content/uploads/2015/07/angular.jpeg)
+![Git Bash](https://git-for-windows.github.io/favicon.ico) 
 
 ### Development Enviroment
 visual studio code, angular2.
