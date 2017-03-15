@@ -46,7 +46,8 @@ visual studio code, angular2.
 for the product distribution we use [Heroku](https://www.heroku.com/)
 
 ### Version Control
-![a](https://i.imgur.com/gj7aVMv.png)
+
+![git](http://www.molecularecologist.com/wp-content/uploads/2013/11/github-logo.jpg)
 ### Coding Convention
 [JavaScript Style Guide](https://google.github.io/styleguide/javascriptguide.xml)
 ### Initial Architecture
