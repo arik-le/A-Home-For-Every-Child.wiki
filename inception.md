@@ -8,6 +8,19 @@ As for the development process, we are going to use an Agile approach, for being
 
 ### Initial Planning
 
+|   |   |   |   |   |   |
+|---|---|---|---|---|---|
+| 1  |   |   |   |   |   |
+| 2 |   |   |   |   |   |
+| 3  |   |   |   |   |   |
+| 4  |   |   |   |   |   |
+| 5  |   |   |   |   |   |
+| 6  |   |   |   |   |   |
+| 7  |   |   |   |   |   |
+| 8  |   |   |   |   |   |
+| 9  |   |   |   |   |   |
+|   |   |   |   |   |   |
+
 ### Risk Management
 
 |   |   |   |   |   |   |
