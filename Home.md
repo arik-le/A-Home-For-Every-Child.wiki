@@ -3,7 +3,16 @@
 ***
 
 ### Team Members
-![](https://scontent.fhfa2-1.fna.fbcdn.net/v/t1.0-1/p160x160/11745734_10205794636679781_4549589914191176401_n.jpg?oh=2cbc069363080621de1048c8bf78ecf8&oe=5930E6F5)
-![](https://scontent.fhfa2-1.fna.fbcdn.net/v/t1.0-1/p160x160/12247031_10207693302630378_5429439287167831670_n.jpg?oh=4321e543135b364469d0451e2eb0bf4e&oe=59725BDD)
-![](https://scontent.fhfa2-1.fna.fbcdn.net/v/t1.0-1/p160x160/10339734_10203657865878158_1676691478203792762_n.jpg?oh=51b50a30a35c072103a72f90440718ae&oe=592AED86)
-![](https://scontent.fhfa2-1.fna.fbcdn.net/v/t1.0-1/p160x160/11174872_10206456757636378_3310407109422305791_n.jpg?oh=cd06263a99459ac7bc74be7a48bea580&oe=5972DDE1)
+***
+
+* Roy Oknin - [royok17](link to profile)
+
+* Gai Maimoni - [gaiMaimoni](link to profile)
+
+* Arik Levy - [arik-le](https://github.com/arik-le)
+
+* Michael Gabbay - [michael-ga](https://github.com/michael-ga)
+
+### Team Diversity
+We are a team of 4 different people, one member is married , one athaist, we all came with  different points of view and ideas, and each one of our team have is own unique skills that contribute to the team to make the best product
+
