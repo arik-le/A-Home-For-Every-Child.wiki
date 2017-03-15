@@ -8,18 +8,18 @@ As for the development process, we are going to use an Agile approach, for being
 
 ### Initial Planning
 
-|   |   |   |   |   |   |
-|---|---|---|---|---|---|
-| 1  |   |   |   |   |   |
-| 2 |   |   |   |   |   |
-| 3  |   |   |   |   |   |
-| 4  |   |   |   |   |   |
-| 5  |   |   |   |   |   |
-| 6  |   |   |   |   |   |
-| 7  |   |   |   |   |   |
-| 8  |   |   |   |   |   |
-| 9  |   |   |   |   |   |
-|   |   |   |   |   |   |
+|    |       Task       | Estimated Time  |   
+|--- |---               |---              |
+| 1  | Managing and evaluating initial requirment with the client              |          1 day       | 
+| 2  | Sketch of the site appearance, domain name selection, site features   |      14 days           |   
+| 3  | Learning and understanding our database and work enviroment              |     1 days           | 
+| 4  | First UML of our web application plugin                   |      2 days            |
+| 5  | Initial website Design and interface                |          7 days       |
+| 6  | Build and Design the web App GUI               |       14 days          |
+| 7  | Validation and testing                 |         7 days        |
+| 8  | Presentation of the product to the customer, getting Feedback after a running period                |         7 day        |
+| 9  | Improvment, final validation               |        7 days         |
+| 10   | Product Launch and Presentation |        1 day         |
 
 ### Risk Management
 
