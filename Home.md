@@ -28,5 +28,16 @@ and provide them A safe and warm house even tough they came from complicated bac
 * The parents of the childrens
 * The Teachers and guides of the childrens
 
+## Team Values
+***
+1. Supporting each other 
+2. Coperative making desicions togeder
+3. Open minded people
+4. Behaving with integrity 
 
+## Team Communication
+***
+We discuss our development on Weekly meetings ,on the meetings we are setting goals, and working togeder on the same place.
+We have A whatsApp Group related to the project and we availible on our free time to discuss about any issue.
+in addition we use Git tools for communication and for version control.
 
