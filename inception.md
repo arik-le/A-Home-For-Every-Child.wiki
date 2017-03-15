@@ -23,18 +23,18 @@ As for the development process, we are going to use an Agile approach, for being
 
 ### Risk Management
 
-|   |   |   |   |   |   |
-|---|---|---|---|---|---|
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
-|   |   |   |   |   |   |
+|   | risk  |  type | might cause | Dealing with risk |  probability | Severity | resluts |
+|---|---|---|---|---|---|---|---|
+| 1 |  Failure to comply with the schedule of application programming | development  |  Unhappy customers,fail to accomplish our target to help children at risk , non-establishment of the application | Good planning of the schedule with the recommendations of the lecturers | 2 | 4 | 8 |
+| 2 |  The application requires more resources.  | development  | Part of the the interfaces of the application may not exist | Check data resources we have in the course compare torequirements the organization | 2 | 3 | 6 |
+| 3 | the project is complex more than we thought at the beginning . | development | The product will not answer all the customer's requirements |Setting Meeting and look where could be facilitate the development of the application  | 2 | 3 | 6 |
+| 4 | This application will be slow and heavy in some / all mobile devices.  | product | The organization members will not use the app  | 1 | 3 | 3 |
+| 5 | The application was not inough Satisfied for The organization members | technological  | The organization members will rarely use the app | 1  | 2  | 2  |
+| 6 |  System information security is not enough reliable | technological  | Sensitive information may be exposed  | 3  | 5 | 15 |
+| 7 |   |   |   |   |   |   |   |
+| 8 |   |   |   |   |   |   |   |
+| 9 |   |   |   |   |   |   |   |
+| 10 |   |   |   |   |   |   |   |
 
 ## Development
 
