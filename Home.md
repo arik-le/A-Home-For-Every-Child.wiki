@@ -20,9 +20,13 @@ We are a team of 4 different people, one member is married , one athaist, we all
 ## Client
 * **A HOME FOR EVERY CHILD** 
   
-the organization takes care of childrens at risk or 
+the organization takes care of childrens at risk 
+and provide them A safe and warm house even tough they came from complicated background.
 
-
+###### Person of interest
+* The Organization
+* The parents of the childrens
+* The Teachers and guides of the childrens
 
 
 
