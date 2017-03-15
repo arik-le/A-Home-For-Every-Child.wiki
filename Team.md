@@ -6,7 +6,7 @@
 
 * Roy Oknin - [royok17](link to profile)
 
-* Gai Maimoni - [gaiMaimoni](link to profile)
+* Gai Maimoni - [gaiMaimoni](https://github.com/gaiMaimoni)
 
 * Arik Levy - [arik-le](https://github.com/arik-le)
 
