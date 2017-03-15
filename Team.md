@@ -4,7 +4,7 @@
 ### Team Members
 ***
 
-* Roy Oknin - [royok17](link to profile)
+* Roy Oknin - [royok17](https://github.com/royok17)
 
 * Gai Maimoni - [gaiMaimoni](https://github.com/gaiMaimoni)
 
