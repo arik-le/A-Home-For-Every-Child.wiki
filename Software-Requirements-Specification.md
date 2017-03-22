@@ -1,1 +1,1 @@
-link to doc file click [here](https://drive.google.com/open?id=0B0wekCDSuS_JZld3U3R4X3JGMXc)
+link to doc file click [here](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/SRS%20-%20Home%20for%20every%20Child.docx)
