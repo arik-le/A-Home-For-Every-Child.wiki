@@ -17,7 +17,7 @@ As for the development process, we are going to use an Agile approach, for being
 | 1  | Managing and evaluating initial requirment with the client              |          1 day       | 
 | 2  | Sketch of the site appearance, domain name selection, site features   |      2 days           |   
 | 3  | meeting with the organization to discuss about their requirments   |      1 day           |   
-| 4  | Learning and understanding our database and work enviroment              |     3 day s          | 
+| 4  | Learning and understanding our database and work enviroment              |     3 days          | 
 | 5  | UML Design of our web application plugin                   |      2 days            |
 | 6  | Initial website Design and interface                |          14 days       |
 | 7  | Build and Design the web App GUI               |       14 days          |
