@@ -5,15 +5,19 @@
 ***
 
 * Roy Oknin: - [royok17](https://github.com/royok17)
+
   about: gender: male, age:27, address: Givat Yearim, relationship status: single.
 
 * Gai Maimoni - [gaiMaimoni](https://github.com/gaiMaimoni)
+
   about: gender: male, age:28, address: Jerusalem-Pisgat Zeev, relationship status: single.
 
 * Arik Levy - [arik-le](https://github.com/arik-le)
+
   about: gender: male, age:27, address: Jerusalem-Pat, relationship status: single. 
 
 * Michael Gabbay - [michael-ga](https://github.com/michael-ga)
+
   about: gender: male, age:25, address: Jerusalem-Katamonim, relationship status: married. 
 
 ***
