@@ -46,7 +46,7 @@ This document specifies the formats in which we manage the system architecture. 
 
 ### CRC Cards & Class Diagrams
 
-#Child
+### Child
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
@@ -54,14 +54,14 @@ This document specifies the formats in which we manage the system architecture. 
 | keeps notification for parents | Database |
 
 
-#Users
+### Users
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | identify user type and permission   | database |
 | view child information   | Child |
 
-#Admin
+### Admin
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
@@ -70,7 +70,7 @@ This document specifies the formats in which we manage the system architecture. 
 | Add/Remove Childrens to system| Child |
 | Change user information | Users |
 
-#Moadonit
+### Moadonit
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
