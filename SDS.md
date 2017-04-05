@@ -55,16 +55,21 @@ my opinion of classes for class diagrams:Child-Care Facilty,Kid,User(with differ
 **Fill Report Diagram** 
 ![Fill Report](http://i.imgur.com/Lumu7ZQ.jpg)
 Timeline:
-* Login to the site - authentication.
-* scrolling and searching for the kid you to write about him. 
-* fill the report in the designated areas.
-* the app is checking if all fill area's filled correctly.
-* the app add the data to db.
-* the db store the data in the designated slot.
-* a success massage is sent from the app.
-* the massage is showen to the user ("the report was succesfully added").
-* the user logout.
- 
+* send Login request to the server - authentication.
+* user loged in - view home page.
+* user select child to fill the report .
+* the server go to database and take the object of this child.
+* the database return the object child to server.
+* the server show "report page" for this child to user.
+* user make request to the server to fill report on child.
+* the server checked if all the field(that the user has to fill) are filled.
+* incase fields are not filled correctly -  server send to user message to fill again
+* incase all fields are filled correctly -  server go to report class to create new report
+* add report to child reports list
+* child context update in database
+* database to server that "report added"
+* server send message to user "report added"
+
 **Generate a Statistic Report of Manager**
 ![Statistic report](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/Generate%20a%20statistical%20report.jpg)
 
