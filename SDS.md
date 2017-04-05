@@ -97,7 +97,8 @@ on Firebase database, using Json objects on the system.
 
 |   | Risk  |  Type | Might cause | Treatment |  Probability | Severity | Results |
 |---|---|---|---|---|---|---|---|
-| 1 |  Web-app display good at all mobile platform | development  |  Unhappy customers,fail to accomplish our target to help children at risk ,  | Good planning of the schedule with the recommendations of the lecturers | 2 | 4 | 8 |
+| 1 |  Web-app display good at all mobile platform | development  |  Unhappy customers,fail to accomplish our target to help children at risk ,  | get recommendations of the lecturers, agree on specific group of platforms | 3 | 5 | 15 |
+|---|---|---|---|---|---|---|---|
 
 
 
