@@ -53,7 +53,7 @@ my opinion of classes for class diagrams:Child-Care Facilty,Kid,User(with differ
 עשיתי 2 תרשימי סדרה בזמן על שתי פונקציות עיקריות באפליקציה שלנו שזה למלא דו"ח ולהפיק דו"ח סטטיסטי
 
 **Fill Report Diagram** 
-![Fill Report]([img]http://i.imgur.com/Lumu7ZQ.jpg[/img])
+![Fill Report](http://i.imgur.com/Lumu7ZQ.jpg)
 Timeline:
 * Login to the site - authentication.
 * scrolling and searching for the kid you to write about him. 
