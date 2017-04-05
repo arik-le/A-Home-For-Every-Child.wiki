@@ -49,6 +49,7 @@ This document specifies the formats in which we manage the system architecture. 
 | ----- |
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
+| asf   | sadfgfds|
 
 
 דעה שלי לגבי מחלקות שצריך בתרשים מחלקות...
