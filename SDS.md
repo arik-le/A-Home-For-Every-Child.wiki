@@ -45,6 +45,10 @@ This document specifies the formats in which we manage the system architecture. 
 ### Deployment Diagrams
 
 ### CRC Cards & Class Diagrams
+| Child | 
+| Responsibilities | Collaborators |
+
+
 
 דעה שלי לגבי מחלקות שצריך בתרשים מחלקות...
 my opinion of classes for class diagrams:Child-Care Facilty,Kid,User(with different Clearences),Admin Managements,Report,Statistic's Report(create function) ....
