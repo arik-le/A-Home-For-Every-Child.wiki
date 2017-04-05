@@ -157,9 +157,9 @@ on Firebase database, using Json objects on the system.
 
 
 ### Non-functional Requirements
-# database transactions will not take too much time.
-# Easy to use API and force using minimal set of clicks for every action.
-# The application view should be good looking and attractive for the users.  
+* database transactions will not take too much time.
+* Easy to use API and force using minimal set of clicks for every action.
+* The application view should be good looking and attractive for the users.  
 
 
 #### Risk Management
