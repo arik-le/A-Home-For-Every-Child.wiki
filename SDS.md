@@ -85,17 +85,19 @@ Timeline:
 * the user is log out.
 
 ### Persistence
-system data will and application context will be stored as A firebase project 
-on Firebase database, using Json object on the system. 
+System data and application context will be stored as A firebase project 
+on Firebase database, using Json objects on the system. 
 
 
 ### Non-functional Requirements
+
+
 
 #### Risk Management
 
 |   | Risk  |  Type | Might cause | Treatment |  Probability | Severity | Results |
 |---|---|---|---|---|---|---|---|
-| 1 |  Failure to comply with the schedule of application programming | development  |  Unhappy customers,fail to accomplish our target to help children at risk , non-establishment of the application | Good planning of the schedule with the recommendations of the lecturers | 2 | 4 | 8 |
+| 1 |  Web-app display good at all mobile platform | development  |  Unhappy customers,fail to accomplish our target to help children at risk ,  | Good planning of the schedule with the recommendations of the lecturers | 2 | 4 | 8 |
 
 
 
