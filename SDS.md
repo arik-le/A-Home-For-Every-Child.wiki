@@ -50,14 +50,31 @@ This document specifies the formats in which we manage the system architecture. 
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| asf   | sadfgfds |
+| contains flowing data updated by guides/parents| Database |
+| keeps notification for parents | Database |
 
-#Child
+
+#Users
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| asf   | sadfgfds |
+| identify user type and permission   | database |
+| view child information   | Child |
 
+#Admin
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Add/Remove users to system   | users |
+| Add/Remove Moadonit to system| Moadonit |
+| Add/Remove Childrens to system| Child |
+| Change user information | Users |
+
+#Moadonit
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| view children's list   | Child |
 
 דעה שלי לגבי מחלקות שצריך בתרשים מחלקות...
 my opinion of classes for class diagrams:Child-Care Facilty,Kid,User(with different Clearences),Admin Managements,Report,Statistic's Report(create function) ....
