@@ -166,7 +166,7 @@ on Firebase database, using Json objects on the system.
 |---|---|---|---|---|---|---|---|
 | 1 |  Web-app display good at all mobile platform | development  |  Unhappy customers,fail to accomplish our target to help children at risk ,  | get recommendations of the lecturers, agree on specific group of platforms | 3 | 5 | 15 |
 | 2 | Database will not satisfy expectations and will work slow | Enviroment | people won't use the app | check as soon as possible database speed |2|3|6|
-| 3 | maintence of the application will require more resources | database will be not enough to store data | clear data that is not relevant after A period of time. |3|3|9|
+| 3 | Enviroment |maintence of the application will require more resources | database will be not enough to store data | clear data that is not relevant after A period of time. |3|3|9|
 
 
 
