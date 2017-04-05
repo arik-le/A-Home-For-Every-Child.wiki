@@ -50,16 +50,31 @@ This document specifies the formats in which we manage the system architecture. 
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| contains flowing data updated by guides/parents| Database |
-| keeps notification for parents | Database |
-
+| saves flowing data updated by guides/parents| Database |
+| saves notification for parents | Database |
 
 ### Users
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| identify user type and permission   | database |
-| view child information   | Child |
+| keep data about all the users in the system | Database | 
+| identify user type and permission   | Database |
+| authentication for user  | Child |
+
+### ParentUser
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| view important message   | Child |
+| view child recent updates   | Child |
+| fill up a form | Forms |
+
+### StaffUser
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| send important messages  | Child |
+| upload updates about A child   | Child |
 
 ### Admin
 
@@ -67,8 +82,9 @@ This document specifies the formats in which we manage the system architecture. 
 | ---------------- | ------------- |
 | Add/Remove users to system   | users |
 | Add/Remove Moadonit to system| Moadonit |
-| Add/Remove Childrens to system| Child |
-| Change user information | Users |
+| Add/Remove Children to system| Child |
+| Change user properties | Users |
+| reset password for users | Users |
 
 ### Moadonit
 
