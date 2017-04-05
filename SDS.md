@@ -76,6 +76,12 @@ This document specifies the formats in which we manage the system architecture. 
 | ---------------- | ------------- |
 | view children's list   | Child |
 
+### Form
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| let parent fill up an update form about their child | Child |
+
 דעה שלי לגבי מחלקות שצריך בתרשים מחלקות...
 my opinion of classes for class diagrams:Child-Care Facilty,Kid,User(with different Clearences),Admin Managements,Report,Statistic's Report(create function) ....
 
