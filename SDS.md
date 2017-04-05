@@ -30,8 +30,6 @@ This document specifies the formats in which we manage the system architecture. 
 |8| Distribution | distribute by firebase console | Critical |
 |9| Fill Report (mobile)  | the parent/teacher will wan't the fill a report on their kids for passing the information to the staff | Low|
 |10| About  | information and guide how to use the site | Low|
-|11| Password recovery  | the user will be able to recover and change password using Email | Low|
-
 
 ## Related Documentation
 - [Risk Management](./inception#risk-management)
