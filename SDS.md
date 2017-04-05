@@ -85,6 +85,9 @@ Timeline:
 * the user is log out.
 
 ### Persistence
+system data will and application context will be stored as A firebase project 
+on Firebase database, using Json object on the system. 
+
 
 ### Non-functional Requirements
 
