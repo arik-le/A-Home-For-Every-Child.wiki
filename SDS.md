@@ -50,29 +50,36 @@ This document specifies the formats in which we manage the system architecture. 
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| saves flowing data updated by guides/parents| Database |
-| saves notification for parents | Database |
+| Knows it's name  | |
+| knows flowing data updated by guides/parents|  |
+| knows important messages sent to it  |  |
+| shows flowing data updated by guides/parents|  |
+| shows important messages sent to it  |  |
+| shows it's filled forms | Forms |
 
-### Users
+### User
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| keep data about all the users in the system | Database | 
-| identify user type and permission   | Database |
-| authentication for user  | Child |
+| knows it's user name||
+| knows it's password ||
+| knows it's type and permission   |  |
+| Computes Authentication for user by username | Database |
 
 ### ParentUser
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| view important message   | Child |
-| view child recent updates   | Child |
-| fill up a form | Forms |
+| knows it's user properties | User |
+| view  Child context  | Child |
+| fill up a form | Forms,Child |
+| upload updates about A child   | Child |
 
 ### StaffUser
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
+| knows it's user properties | User |
 | send important messages  | Child |
 | upload updates about A child   | Child |
 
@@ -80,23 +87,30 @@ This document specifies the formats in which we manage the system architecture. 
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
+| knows it's user properties | User |
 | Add/Remove users to system   | users |
 | Add/Remove Moadonit to system| Moadonit |
 | Add/Remove Children to system| Child |
 | Change user properties | Users |
-| reset password for users | Users |
+| Reset password for users | Users |
 
 ### Moadonit
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
+| knows it's name ||
+| knows it's location ||
+| knows it's staff users ||
 | view children's list   | Child |
 
 ### Form
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| let parent fill up an update form about their child | Child |
+| knows it's question list |  |
+| get Input from parent ||
+| validate input received||
+| add form to database | Child,Database|
 
 דעה שלי לגבי מחלקות שצריך בתרשים מחלקות...
 my opinion of classes for class diagrams:Child-Care Facilty,Kid,User(with different Clearences),Admin Managements,Report,Statistic's Report(create function) ....
