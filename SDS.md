@@ -45,9 +45,8 @@ This document specifies the formats in which we manage the system architecture. 
 ### Deployment Diagrams
 
 ### CRC Cards & Class Diagrams
-| Child | 
-| ----- |
-Card
+| Child | |
+| ----- | |
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | asf   | sadfgfds|
