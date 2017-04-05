@@ -157,7 +157,9 @@ on Firebase database, using Json objects on the system.
 
 
 ### Non-functional Requirements
-
+# database transactions will not take too much time.
+# Easy to use API and force using minimal set of clicks for every action.
+# The application view should be good looking and attractive for the users.  
 
 
 #### Risk Management
@@ -171,6 +173,8 @@ on Firebase database, using Json objects on the system.
 
 
 #### Security
+User authentication system will be on the application to prevent unknown person enter,
+besides the Firebase security system that should keep the data safe. 
 
 ### Initial Test Plan (optional)
 
