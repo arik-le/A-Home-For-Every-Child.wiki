@@ -44,7 +44,8 @@ This document specifies the formats in which we manage the system architecture. 
 my opinion of classes for class diagrams:Child-Care Facilty,Kid,User(with different Clearences),Admin Managements,Report,Statistic's Report(create function) ....
 
 ### Behaviour : Sequence and/or State Diagrams
-
+**Fill Report Diagram** 
+![Fill Report](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/Fill%20report.jpg)
 ### Persistence
 
 ### Non-functional Requirements
