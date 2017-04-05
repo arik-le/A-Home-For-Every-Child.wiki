@@ -101,6 +101,7 @@ This document specifies the formats in which we manage the system architecture. 
 | knows it's name ||
 | knows it's location ||
 | knows it's staff users ||
+| knows it's Children list | Child|
 | view children's list   | Child |
 
 ### Form
