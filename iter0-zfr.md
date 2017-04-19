@@ -21,6 +21,20 @@ We are interested in quality and controlled development, and therefore we requir
 #### Total Estimation
 #### Screen shots
 
+
+## User stories
+
+parent will be able to log in into the system.
+parent will be able to watch updates about his child.
+parent will be able to read personal messages.
+parent will be able to send feedback form about his child to the organization team.
+
+guide will be able to update child profile.
+guide will be able to send personal messages to parents.
+guide will be able to post updates for every child.
+
+
+
 ## Documentation
 Relevant docs. diagrams
 
