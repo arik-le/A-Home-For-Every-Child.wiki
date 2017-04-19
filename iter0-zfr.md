@@ -13,9 +13,7 @@ We are interested in quality and controlled development, and therefore we requir
 ## Task Management
 
 [Main Task Board](https://github.com/arik-le/A-Home-For-Every-Child/projects/1)
-
 [Product Backlog - issues](https://github.com/arik-le/A-Home-For-Every-Child/issues?utf8=✓&q=label%3Abacklog)
-
 [Bug Report - issues](https://github.com/arik-le/A-Home-For-Every-Child/issues?utf8=%E2%9C%93&q=label%3Abug)
 
 
