@@ -31,6 +31,7 @@ parent will be able to send feedback form about his child to the organization te
 
 guide will be able to update child profile.
 guide will be able to send personal messages to parents.
+guide will be able to send general messages to parents.
 guide will be able to post updates for every child.
 
 
