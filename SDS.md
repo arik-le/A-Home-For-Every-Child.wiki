@@ -160,6 +160,8 @@ on Firebase database, using Json objects on the system.
 * database transactions will not take too much time.
 * Easy to use API and force using minimal set of clicks for every action.
 * The application view should be good looking and attractive for the users.  
+* System login time will be no more than 2 seconds.
+* only up to 20 General messages will be stored on database, personal messages will be removed only by the user.
 
 
 #### Risk Management
