@@ -26,7 +26,7 @@ Relevant docs. diagrams
 
 ## Meeting Summaries
 
-##05/04/17
+## 05/04/17
 During our last meeting with the organization,
 we showed our SRS document and system prototype based on the first meeting we had. as A result we discussed again about the requirements and we decided together to focus on the mobile application only, instead of PC web Application. in addition we decided to not refer to the statistics and less focus in  organization reports system. we focus on mobile application communication between parents and staff members of the Organization and social workers.
 
