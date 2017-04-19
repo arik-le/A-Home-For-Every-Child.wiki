@@ -46,7 +46,7 @@ This document specifies the formats in which we manage the system architecture. 
 
 ### CRC Cards & Class Diagrams
 
-## Child
+#### Child
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
@@ -57,7 +57,7 @@ This document specifies the formats in which we manage the system architecture. 
 | shows important messages sent to it  |  |
 | shows it's filled forms | Forms |
 
-## User
+#### User
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
@@ -66,7 +66,7 @@ This document specifies the formats in which we manage the system architecture. 
 | knows it's type and permission   |  |
 | Computes Authentication for user by username | Database |
 
-## ParentUser
+#### ParentUser
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
@@ -75,7 +75,7 @@ This document specifies the formats in which we manage the system architecture. 
 | fill up a form | Forms,Child |
 | upload updates about A child   | Child |
 
-## StaffUser
+#### StaffUser
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
@@ -83,7 +83,7 @@ This document specifies the formats in which we manage the system architecture. 
 | send important messages  | Child |
 | upload updates about A child   | Child |
 
-## Admin
+#### Admin
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
@@ -94,7 +94,7 @@ This document specifies the formats in which we manage the system architecture. 
 | Change user properties | Users |
 | Reset password for users | Users |
 
-## Moadonit
+#### Moadonit
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
@@ -104,7 +104,7 @@ This document specifies the formats in which we manage the system architecture. 
 | knows it's Children list | Child|
 | view children's list   | Child |
 
-## Form
+#### Form
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
