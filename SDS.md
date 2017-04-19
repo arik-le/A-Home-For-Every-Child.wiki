@@ -38,6 +38,9 @@ This document specifies the formats in which we manage the system architecture. 
 ## UML Modeling
 
 ### Deployment Diagrams
+in the diagram below we can see all thw interfaces and the hardware that we need for application deployment.
+the users of the application use in it only from their mobile devices. all the data will be stored in firebase database.
+all the system will be around the firebase like we can see in the diagram below.
 ![Deployment Diagrams](https://image.slidesharecdn.com/firebasegamingevent-160306224520/95/gcp-gaming-2016-seoul-korea-firebase-22-638.jpg?cb=1457306306)
 
 ### CRC Cards & Class Diagrams
