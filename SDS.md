@@ -160,9 +160,10 @@ on Firebase database, using Json objects on the system.
 
 |   | Risk  |  Type | Might cause | Treatment |  Probability | Severity | Results |
 |---|---|---|---|---|---|---|---|
-| 1 |  Web-app display good at all mobile platform | development  |  Unhappy customers,fail to accomplish our target to help children at risk ,  | get recommendations of the lecturers, agree on specific group of platforms | 3 | 5 | 15 |
-| 2 | Database will not satisfy expectations and will work slow | Enviroment | people won't use the app | check as soon as possible database speed |2|3|6|
-| 3 | maintence of the application will require more resources | Enviroment | database will be not enough to store data | clear data that is not relevant after A period of time. |3|3|9|
+| 1 |  Web-App display good at all mobile platform | development  |  Unhappy customers,fail to accomplish our target to help children at risk ,  | get recommendations of the lecturers, agree on specific group of platforms | 3 | 5 | 15 |
+| 2 | Database will not satisfy expectations and will work slow | Environment | people won't use the App | check as soon as possible database speed |2|3|6|
+| 3 | maintenance of the application will require more resources | Environment | database will be not enough to store data | clear data that is not relevant after A period of time. |3|3|9|
+| 4 | Understanding working with Angular will take to much time | development |---|---|---|---|---|
 
 
 #### Security
