@@ -164,7 +164,7 @@ on Firebase database, using Json objects on the system.
 | 2 | Database will not satisfy expectations and will work slow | Environment | people won't use the App | check as soon as possible database speed |2|3|6|
 | 3 | maintenance of the application will require more resources | Environment | database will be not enough to store data | clear data that is not relevant after A period of time. |3|3|9|
 | 4 | Understanding working with Angular will take to much time | Development | project might not be done on time or less functionality will be provided| make an effort on the first iteration to this purpose and to determine if instead to use Android studio. | 3 | 4 |12|
-
+| 5 |  working with Firebase DB can be not comfortable and  | check alternative DB |---|---|---|---|---|
 
 #### Security
 User authentication system will be on the application to prevent unknown person enter,
