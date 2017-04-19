@@ -1,6 +1,12 @@
 # Iteration 0 - Zero Feature Release
 
 ## Iteration Goals
+We are interested in quality and controlled development, and therefore we require systematic and targeted management, as well as the use of software engineering tools to manage the project and control the code versions.
+- Completion of familiarity with the required development tools.
+- Reporting progress with a prototype to the organization we work with.
+- Set milestones for each iteration.
+- divide the work into small tasks that we can estimate time for each task.
+- Getting started with version control.
 
 ## Team Roles
 
