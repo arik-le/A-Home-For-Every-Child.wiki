@@ -163,11 +163,16 @@ on Firebase database, using Json objects on the system.
 
 |   | Risk  |  Type | Might cause | Treatment |  Probability | Severity | Results |
 |---|---|---|---|---|---|---|---|
-| 1 |  Web-App display good at all mobile platform | development  |  Unhappy customers,fail to accomplish our target to help children at risk ,  | get recommendations of the lecturers, agree on specific group of platforms | 3 | 5 | 15 |
-| 2 | Database will not satisfy expectations and will work slow | Environment | people won't use the App | check as soon as possible database speed |2|3|6|
-| 3 | maintenance of the application will require more resources | Environment | database will be not enough to store data | clear data that is not relevant after A period of time. |3|3|9|
-| 4 | Understanding working with Angular will take to much time | Development | project might not be done on time or less functionality will be provided| make an effort on the first iteration to this purpose and to determine if instead to use Android studio. | 3 | 4 |12|
-| 5 |  working with Firebase DB can be not comfortable and  | Development | exceed from the application schedule |check alternative DB | 2 | 2 | 4 |
+| 1 |  Web-App display good at all mobile platform | development  |  Unhappy customers,fail to accomplish our target to help children at risk ,  | get recommendations of the lecturers, agree on specific group of platforms | 2 | 2 | 4 |
+| 2 | Database will not satisfy expectations and will work slow | Environment | people won't use the App | check as soon as possible database speed | 2 | 3 | 6 |
+| 3 | maintenance of the application will require more resources | Environment | database will be not enough to store data | clear data that is not relevant after A period of time. | 1 | 3 | 3 |
+| 4 | Understanding working with Angular will take to much time | Development | project might not be done on time or less functionality will be provided| make an effort on the first iteration to this purpose and to determine if instead to use Android studio. | 2 | 3 | 6 |
+| 5 |  working with Firebase DB can be not comfortable and  | Development | exceed from the application schedule |check alternative DB | 1 | 2 | 2 |
+| 6 | security won't be up to the appropriate standards | Technological | user's personal data will be exposed  | advice the organization to provide A better security for the application with an outside company | 2 | 3 | 6 |
+| 7 | one of the team members might quit from the team | Personal | exceed from the application schedule | plan how to catch up with the schedule with 3 programmers.| 1 | 3 | 3 |
+| 8 | the application will not be as good as the organization expected | Technological | the application will be not used by the organization, programmers and organization member won't be satisfied | make an appointments with the organization agent as much as possible and represent current progress and get feedback|  | 2 | 2 | 4 |
+| 9 | paperwork and documention will cost too much time and affect the time left for programming | Organization | exceed from schedule | split the job between members and allocate time for programming |1|2|2|
+
 
 #### Security
 User authentication system will be on the application to prevent unknown person enter,
