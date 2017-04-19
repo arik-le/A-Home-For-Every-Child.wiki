@@ -38,7 +38,7 @@ This document specifies the formats in which we manage the system architecture. 
 ## UML Modeling
 
 ### Deployment Diagrams
-![Deployment Diagrams]https://image.slidesharecdn.com/firebasegamingevent-160306224520/95/gcp-gaming-2016-seoul-korea-firebase-22-638.jpg?cb=1457306306
+![Deployment Diagrams](https://image.slidesharecdn.com/firebasegamingevent-160306224520/95/gcp-gaming-2016-seoul-korea-firebase-22-638.jpg?cb=1457306306)
 
 ### CRC Cards & Class Diagrams
 
