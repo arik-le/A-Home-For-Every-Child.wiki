@@ -1,12 +1,10 @@
 # SDS - Software Design Specification
 
 ## Introduction Document Goals
-הגדרות של המסמך
 
 This document specifies the formats in which we manage the system architecture. The purpose of this document is to organize the system diagrams, working on the charts assists in planning the various system components, interfaces and relations between them. Distribution departments – building the relations between the departments as simple as possible. Connections between the different layers - database, logic, users, GUI interface.
 
 ### Main Goals 
-מה המטרות העיקריות שלנו בדף התיכון
 
 * Preparation for clear implementation code.
 * Assistance in division of implementation tasks between the team members.
@@ -16,7 +14,6 @@ This document specifies the formats in which we manage the system architecture. 
 * Emphasis on developments advised to be of thought preceding the implementation.
 
 ### Capabilities
- יכולות עסקיות וטכניות של האפליקציה - לפי סדר מלמעלה ללמטה למימוש במהלך עבודה על הפרויקט 
 
 |      | **Capability**  | **Capability Description** | **Risk Level** |         
 | ----- | ------------ | ------------------------------ | ------------------------------------ | 
@@ -37,11 +34,9 @@ This document specifies the formats in which we manage the system architecture. 
 - [[sds]]
 - [[SDS Review Summary]]
 
-צריך לסדר 
-## UML Modeling
-(Each diagram should come with a description section, discussing the various considerations leading to the suggested design)
 
-צריך לעשות 3 תרשימי יואמאל - תרשים מחלקות עם כרטיסי סיארסי , הפצה , וסדרה בזמן
+## UML Modeling
+
 ### Deployment Diagrams
 
 ### CRC Cards & Class Diagrams
@@ -113,11 +108,7 @@ This document specifies the formats in which we manage the system architecture. 
 | validate input received||
 | add form to database | Child,Database|
 
-דעה שלי לגבי מחלקות שצריך בתרשים מחלקות...
-my opinion of classes for class diagrams:Child-Care Facilty,Kid,User(with different Clearences),Admin Managements,Report,Statistic's Report(create function) ....
-
 ### Behaviour : Sequence and/or State Diagrams
-עשיתי 2 תרשימי סדרה בזמן על שתי פונקציות עיקריות באפליקציה שלנו שזה למלא דו"ח ולהפיק דו"ח סטטיסטי
 
 **Fill Report Diagram** 
 ![Fill Report](http://i.imgur.com/Lumu7ZQ.jpg)
@@ -173,11 +164,6 @@ on Firebase database, using Json objects on the system.
 | 3 | Enviroment |maintence of the application will require more resources | database will be not enough to store data | clear data that is not relevant after A period of time. |3|3|9|
 
 
-
 #### Security
 User authentication system will be on the application to prevent unknown person enter,
 besides the Firebase security system that should keep the data safe. 
-
-### Initial Test Plan (optional)
-
-### Wireframes
