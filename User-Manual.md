@@ -1,54 +1,72 @@
-About the App
+# About the App
 
-'Home-For-Every-Child' is a mobile web-app that help communicate between parents/teachers of the kids to their guides/social workers.
-each child is treated by the organization by varius workers and so this app is here to let the parents/tecahers to know and get information on his process, another purpose of the app is to give information to staff by the parents/teachers for better knowledge on how to treat and take care of the child.
+'Home-For-Every-Child' is a mobile web-app that help communicate between parents/teachers of the children to their guides/social workers.
+each child is treated by the organization by varius workers and so this app is here to let the parents/tecahers get information about his process, another purpose of the app is to give information to staff by the parents/teachers for better knowledge on how to treat and take care of the child.
 the app will contain a general massages section that will hold - massages that are relavent to all childrens, also the app will contain a private masseges section the will hold the massages that are relavent to a particular child and that are from his staff, only the parent or the teacher of the child can see this private massages . another option in the app is that the specific parent/teacher can send private massages to the child's staff .  
 
-Install
+_**Install**_
 
 Mobile users need to download the application. This is a web application and nothing need to be installed.
 
-How to work with the app?
+##  How to work with the app?
 
-Sign-up:
-Individual Sign-up is not possible. The organization in charge on the users. The organization can add or remove users.
+_**Sign-up:**_
 
-Sign-in:
+Individual Sign-up is not possible. The organization in charge on the users.
+The organization can add or remove users.
+
+_**Sign-in:**_
+
 Every user get his password and user name from the organization.
 Fill user name and password and press on the 'Login' button.
-Login
 
-Forgot Password:
+![Login](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/IMG-20170420-WA0004.jpg)
+
+_**Forgot Password:**_
+
 Every user can restore his password if needed.
 Press on 'Forgot Password' button. In the next screen just fill you email address and press on the 'Send' button. The password will be send to the user email that noted in the organization database.
-Forgot Password
 
-Main Navigator:
-After Signing in the user will move to the main navigator. From this page the user can move to 'Attendance check', 'Attendance report', 'Messages', 'Personal profile' and 'Logout' by press on the relevant button.
-Main Navigator
+_**App Apearance:**_
 
-Attendance Check:
-This feature is available only to users with 'Trainer' permission.
-Every trainer can see only his team's pupils.In case that the trainer has more than one team, he will need to choose the right team. The trainer need to define the current date and mark if the pupil is present or not.In addition, the trainer can write notes about special cases about the presence of the pupils in the text box at the bottom of the page. At the end of the checking the user need to press on save button, the details will be saved automatically in the database and will update the relevant report table. In case that a pupil missing more than twice in a row he area supervisor will get a push notification about this information.
-[An image is not available yet]
+the app will contain a nav bar which will hold : 'Income Massages' manu, 'Home page', 'Send Form' manu.
+at any position the user can log out by pressing the log out button locationed at the top left. 
+the app will be open first at the home page by default.
 
-Attendance Report:
-This feature is available for all the users, but every user can see reports only for pupils than under his responsibilities(for example, trainers will see the pupils they train and area supervisor will see the pupils that train in their area). This page contains a table for each team that detail about every team's pupil attendance history. The table update constantly while the trainer check attendance and it can't be changed.
-[An image is not available yet]
+![Nav-Bar](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/IMG-20170420-WA0003.jpg)
 
-Messages:
-The purpose of this feature is to send and receive broadcast messages and not personal messages. Every user can send a message if he think it is imported enough that all the other users will know. Every user will get a push notification for every message that one of the other users sent.
-To send a message, the user need to press on 'New Message', pick the title's label that describe his message content and write an appropriate title. The user should write the content of the message and press on 'Send Broadcast'.
-For view a received message, the user need to press on 'Inbox' and pick the wanted message to read.
-[An image is not available yet]
+_**Home page:**_
 
-Personal Profile:
-Every user can decide which optional details to share with other users so that they could recognize him, besides the user name. The available details are: Profile photo, email address, phone number, living area and teams area.
-[An image is not available yet]
+at the home page the user can see photos, massages and more. 
+the user will be able to scroll up/down and see new posts regarding activities relavent to his child, also the user can delete the post if he desire.
 
-Logout:
+![Main Section](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/IMG-20170420-WA0007.jpg)
+
+_**Income Massages Manu:**_
+
+the manu will consist of 3 parts: inbox,outbox,send massage.
+
+**inbox -** this section will be split to general massages and private massages the are sent from the staff to the parent/teacher.
+
+![Inbox](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/IMG-20170420-WA0002.jpg)
+
+**outbox -** the section will hold the varius massages that the user sent to a staff mamber.
+
+**send massage-** the user can send a private massage to a staff member (guide/social-worker/manager),he will need to fill a title and the content of the massage and at the end press 'send'. 
+the user can cleen the entire massage by pressing the 'cleen' button.
+![send massage](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/IMG-20170420-WA0005.jpg)
+
+_**Send Form Manu:**_
+
+the manu will hold sevral built Forms that the user can fill and send to the organization.
+exampales of such forms is: feedback about activity, permit to go on a trip and more.
+
+![Forms](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/IMG-20170420-WA0006.jpg)
+
+_**Logout:**_
+
 Pressing on 'Logout' will move the user to the Login page, and the user will be need to login in the next entrance.
 
-Technical Support and Bugs
+_**Technical Support and Bugs:**_
 
-For any problem and technical support you can contact us with the contact details at the following page: Team Page.
+For any problem and technical support you can contact us with the contact details at the following page: [Team Page](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Team).
