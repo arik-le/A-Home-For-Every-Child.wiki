@@ -42,7 +42,7 @@ guide will be able to post updates for every child.
 ## Documentation
 [User Manual](https://github.com/arik-le/A-Home-For-Every-Child/wiki/User-Manual)
 
-[Developer Manual](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Development-Manual)
+[Developer Manual](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Developer-Manual)
 
 ## Meeting Summaries
 
