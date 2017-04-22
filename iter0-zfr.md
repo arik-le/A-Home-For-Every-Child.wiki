@@ -40,7 +40,7 @@ guide will be able to post updates for every child.
 
 
 ## Documentation
-Relevant docs. diagrams
+[User Manual](https://github.com/arik-le/A-Home-For-Every-Child/wiki/User-Manual)
 
 ## Meeting Summaries
 
