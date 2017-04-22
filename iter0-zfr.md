@@ -41,7 +41,9 @@ guide will be able to post updates for every child.
 
 ## Documentation
 [User Manual](https://github.com/arik-le/A-Home-For-Every-Child/wiki/User-Manual)
+
 [Development Manual](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Development-Manual)
+
 ## Meeting Summaries
 
 #### Date 05/04/17
