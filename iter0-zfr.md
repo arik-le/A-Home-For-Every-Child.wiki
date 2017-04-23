@@ -23,20 +23,19 @@ We are interested in quality and controlled development, and therefore we requir
 
 
 ## User stories
-*Administrator will be able to log in into the system.
-*Administrator will be able to add user to system. 
-*Administrator will be able to remove user from system. 
-*Administrator will be able to reset password to user. 
+-Administrator will be able to log in into the system.
+-Administrator will be able to add user to system. 
+-Administrator will be able to remove user from system. 
+-Administrator will be able to reset password to user. 
 
-*parent/teacher will be able to log in into the system.
-*parent will be able to watch new updates about his child.
-*parent/teacher will be able to read personal messages.
-*parent will be able to send feedback form about his child to the organization team.
-*guide will be able to update child profile.
-*guide will be able to send personal messages to parents.
-*guide will be able to send general messages to parents.
-*guide will be able to post updates for every child.
-
+-parent/teacher will be able to log in into the system.
+-parent will be able to watch new updates about his child.
+-parent/teacher will be able to read personal messages.
+-parent will be able to send feedback form about his child to the organization team.
+-guide will be able to update child profile.
+-guide will be able to send personal messages to parents.
+-guide will be able to send general messages to parents.
+-guide will be able to post updates for every child.
 
 
 ## Documentation
