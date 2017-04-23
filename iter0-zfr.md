@@ -61,4 +61,4 @@ Summary: main application concept changed, due to change of the requirements.
 
 ### Process, Methods & Tools
 
-## Next [Iter1-MVP-XXX](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1-MVP) Planning
+## Next [Iter1-MVP](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1-MVP) Planning
