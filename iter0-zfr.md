@@ -1,9 +1,13 @@
 # Iteration 0 - Zero Feature Release
 
 ## Iteration Goals
-We are interested in quality and controlled development, and therefore we require systematic and targeted management, as well as the use of software engineering tools to manage the project and control the code versions.
 
-Completion of familiarity with the required development tools.Reporting progress with a prototype to the organization we work with.Set milestones for each iteration.divide the work into small tasks that we can estimate time for each task.Getting started with version control.
+In this iteration we begin to build the infrastructure of our application development. This will be expressed by focusing on a number of topics of development, the first being to recognize our development environment, which is angular 2.0, a new language unknown to programmers, and we will need to learn it from the very beginning.
+The second issue will be to prepare the necessary documents with which we will work during the project.
+After our meeting with representatives of the organization we built an SRS requirements document and we also built an SDS architecture document.
+The third issue in this iteration is to devide team roles,create task mangment tools to make a user stories, preparing the user manual and the development menual decomantions, create the prototype of the system and visualize the interface in each of the parameters in our application by the requirements of the organization and To elaborate on the others iterations.
+Finally, we will begin preparing the infrastructure for iteration 1.
+
 
 ## Team Roles
 
