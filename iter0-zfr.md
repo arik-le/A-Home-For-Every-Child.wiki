@@ -21,7 +21,13 @@ After our meeting with representatives of the organization we built an SRS requi
 In this iteration, we will start building the system's main page, which is the user's login page to the system, which will require another task for us to start working on client-server programming. We will also start building the main screen of the application after connecting each of our types of users: home page for parents / teachers, home page for guides/ social workers and home page for the administrator.
 
 #### Iteration 2:
+In iteration 2 we will continue to build the main screen after users login to the app. we begin to building all objects that we need for the system and connect between them as needed - in order to do so we have to get all the necessary forms from the organization and start building the appropriate hierarchy for the system. In addition, we will begin by creating a minimal design that will serve as a basis for building the general design of the system in the following itrations.
+Finally we begin by recognizing the work with database of firebase.
 
+#### Iteration 3:
+
+
+#### Iteration 4:
 
 
 ## Task Management
