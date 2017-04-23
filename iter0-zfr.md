@@ -23,45 +23,30 @@ Finally, we will begin preparing the infrastructure for iteration 1.
 #### Screen shots
 
 ### User stories
+- Administrator will be able to log in into the system.
+- Administrator will be able to add user to system.
+- Administrator will be able to remove user from system.
+- Administrator will be able to reset password to user.
+- Administrator will be able to add/remove a club house.
+- Administrator will be able to edit user/club house.
+- Administrator will be able to change user permissions.
+- Administrator will be able to delete messages.
 
-Administrator will be able to log in into the system.
+- parent/teacher will be able to log in into the system.
+- parent will be able to watch new updates about his child.
+- parent/teacher will be able to read personal messages.
+- parent will be able to send feedback form about his child to the organization team.
 
-Administrator will be able to add user to system.
-
-Administrator will be able to remove user from system.
-
-Administrator will be able to reset password to user.
-
-Administrator will be able to add/remove a club house.
-
-Administrator will be able to edit user/club house.
-
-Administrator will be able to change user permissions.
-
-Administrator will be able to delete messages.
-
-parent/teacher will be able to log in into the system.
-
-parent will be able to watch new updates about his child.
-
-parent/teacher will be able to read personal messages.
-
-parent will be able to send feedback form about his child to the organization team.
-
-guide will be able to update child profile.
-
-guide will be able to send personal messages to parents.
-
-guide will be able to send general messages to parents.
-
-guide will be able to post updates about every child in his club house.
+- guide will be able to update child profile.
+- guide will be able to send personal messages to parents.
+- guide will be able to send general messages to parents.
+- guide will be able to post updates about every child in his club house.
 
 ## Documentation
-[SRS-decomantion](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/SRS%20-%20Home%20for%20every%20Child.docx)
-[SDS-decomantion]
-[user manual](https://github.com/arik-le/A-Home-For-Every-Child/wiki/User-Manual)
-[developmer manual]()
-Relevant docs. diagrams
+- [SRS-decomantion](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/SRS%20-%20Home%20for%20every%20Child.docx)
+- [SDS-decomantion](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds)
+- [user manual](https://github.com/arik-le/A-Home-For-Every-Child/wiki/User-Manual)
+- [developmer manual]()
 
 ## Meeting Summaries
 Date 05/04/17
