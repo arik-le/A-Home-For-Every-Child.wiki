@@ -17,11 +17,13 @@ The code is managed on 'github', and was written by the following languages:
 * CSS
 * PHP
 
-_**Debug:**_
+_**Debuging and Checking:**_
 
 we recommand using local host for checking and debuging.
-
-url:http://localhost:4200 
+make sure you clone to code from the github page by running `git clone`
+then entering `ng serve`.
+and at the end enter : `http://localhost:4200 `.
+make sure you installed Angular properly.
 
 _**Versions:**_
 
