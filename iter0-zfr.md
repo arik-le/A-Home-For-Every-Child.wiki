@@ -3,8 +3,8 @@
 ## Iteration Goals
 
 In this iteration we begin to build the infrastructure of our application development. This will be expressed by focusing on a number of topics of development.
-- The first being to recognize our development environment, which is angular 2.0, a new language unknown to programmers, and we will need to learn it from the very beginning.
-- The second issue will be to prepare the necessary documents with which we will work during the project.
+- The first being to recognize our development environment, which is angular 2.0, a new language that unfamiliar to us, and we will need to learn it from the beginning.
+- The second issue is will be to prepare the necessary documents with which we will work during the project.
 After our meeting with representatives of the organization we built an SRS requirements document and we also built an SDS architecture document.
 - The third issue in this iteration is to devide team roles,create task mangment tools to make a user stories, preparing the user manual and the development menual decomantions, create the prototype of the system and visualize the interface in each of the parameters in our application by the requirements of the organization and To elaborate on the others iterations.
 - Finally, we will begin preparing the infrastructure for iteration 1.
