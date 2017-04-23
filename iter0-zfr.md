@@ -12,7 +12,9 @@ Finally, we will begin preparing the infrastructure for iteration 1.
 ## Team Roles
 
 ## Task Management
-Main Task BoardProduct Backlog - issuesBug Report - issues
+- Main Task Board (https://github.com/arik-le/A-Home-For-Every-Child/projects/1)
+- Product Backlog 
+- issuesBug Report 
 
 #### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
 
