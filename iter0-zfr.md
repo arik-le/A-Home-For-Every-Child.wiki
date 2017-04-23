@@ -46,7 +46,7 @@ Finally, we will begin preparing the infrastructure for iteration 1.
 - [SRS-decomantion](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/SRS%20-%20Home%20for%20every%20Child.docx)
 - [SDS-decomantion](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds)
 - [user manual](https://github.com/arik-le/A-Home-For-Every-Child/wiki/User-Manual)
-- [developmer manual]()
+- [developer manual]()
 
 ## Meeting Summaries
 Date 05/04/17
