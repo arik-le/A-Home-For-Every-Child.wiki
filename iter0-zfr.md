@@ -27,6 +27,10 @@ We are interested in quality and controlled development, and therefore we requir
 - Administrator will be able to add user to system. 
 - Administrator will be able to remove user from system. 
 - Administrator will be able to reset password to user. 
+- Administrator will be able to add/remove a club house.
+- Administrator will be able to edit user/club house.
+- Administrator will be able to change user permissions.
+- Administrator will be able to delete messages.
 
 - parent/teacher will be able to log in into the system.
 - parent will be able to watch new updates about his child.
@@ -35,7 +39,7 @@ We are interested in quality and controlled development, and therefore we requir
 - guide will be able to update child profile.
 - guide will be able to send personal messages to parents.
 - guide will be able to send general messages to parents.
-- guide will be able to post updates for every child.
+- guide will be able to post updates about every child in his club house.
 
 
 ## Documentation
