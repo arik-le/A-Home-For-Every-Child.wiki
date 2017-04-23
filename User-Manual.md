@@ -42,13 +42,13 @@ the user will be able to scroll up/down and see new posts regarding activities r
 
 ![Main Section](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/IMG-20170420-WA0007.jpg)
 
-_**Income Massages Manu:**_
+_**Income Massages Menu:**_
 
 the manu will consist of 3 parts: inbox,outbox,send massage.
 
 **inbox -** this section will be split to general massages and private massages the are sent from the staff to the parent/teacher.
 
-![Inbox](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/IMG-20170420-WA0002.jpg)
+![Inbox](http://www.interload.co.il/upload/2698976.JPG)
 
 **outbox -** the section will hold the varius massages that the user sent to a staff mamber.
 
