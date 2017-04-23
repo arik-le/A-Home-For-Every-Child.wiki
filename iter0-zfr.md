@@ -57,8 +57,10 @@ guide will be able to send general messages to parents.
 guide will be able to post updates about every child in his club house.
 
 ## Documentation
+[SRS-decomantion](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/SRS%20-%20Home%20for%20every%20Child.docx)
+[SDS-decomantion]
 [user manual](https://github.com/arik-le/A-Home-For-Every-Child/wiki/User-Manual)
-
+[developmer manual]()
 Relevant docs. diagrams
 
 ## Meeting Summaries
