@@ -27,7 +27,7 @@ _**Forgot Password:**_
 Every user can restore his password if needed.
 Press on 'Forgot Password' button. In the next screen just fill you email address and press on the 'Send' button. The password will be send to the user email that noted in the organization database.
 
-_**App Apearance:**_
+## App Apearance:
 
 the app will contain a nav bar which will hold : 'Income Massages' menu, 'Home page', 'Send Form' menu.
 at any position the user can log out by pressing the log out button locationed at the top left. 
