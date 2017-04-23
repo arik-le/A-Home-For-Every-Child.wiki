@@ -29,7 +29,7 @@ Press on 'Forgot Password' button. In the next screen just fill you email addres
 
 _**App Apearance:**_
 
-the app will contain a nav bar which will hold : 'Income Massages' manu, 'Home page', 'Send Form' manu.
+the app will contain a nav bar which will hold : 'Income Massages' menu, 'Home page', 'Send Form' menu.
 at any position the user can log out by pressing the log out button locationed at the top left. 
 the app will be open first at the home page by default.
 
@@ -44,7 +44,7 @@ the user will be able to scroll up/down and see new posts regarding activities r
 
 _**Income Massages Menu:**_
 
-the manu will consist of 3 parts: inbox,outbox,send massage.
+the menu will consist of 3 parts: inbox,outbox,send massage.
 
 **inbox -** this section will be split to general massages and private massages the are sent from the staff to the parent/teacher.
 
@@ -56,9 +56,9 @@ the manu will consist of 3 parts: inbox,outbox,send massage.
 the user can cleen the entire massage by pressing the 'cleen' button.
 ![send massage](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/IMG-20170420-WA0005.jpg)
 
-_**Send Form Manu:**_
+_**Send Form Menu:**_
 
-the manu will hold sevral built Forms that the user can fill and send to the organization.
+the menu will hold sevral built Forms that the user can fill and send to the organization.
 exampales of such forms is: feedback about activity, permit to go on a trip and more.
 
 ![Forms](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/IMG-20170420-WA0006.jpg)
