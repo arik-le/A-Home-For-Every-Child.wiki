@@ -48,7 +48,7 @@ After our meeting with representatives of the organization we built an SRS requi
 - [SRS-decomantion](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/SRS%20-%20Home%20for%20every%20Child.docx)
 - [SDS-decomantion](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds)
 - [user manual](https://github.com/arik-le/A-Home-For-Every-Child/wiki/User-Manual)
-- [developer manual]()
+- [developer manual](https://github.com/arik-le/A-Home-For-Every-Child/wiki)
 
 ## Meeting Summaries
 Date 05/04/17
