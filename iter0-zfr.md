@@ -30,7 +30,8 @@ We will also start to build the algorithms and functions which we will be involv
 
 
 #### Iteration 4:
-
+Although this is the last iteration we have still a lot of work ahead of us. Of course, we will have to finish everything we did not finish with the previous iterations, and after that we will have to invest in designing that our application will be beautiful and convenient for its users. In addition, if the time is right****, we will review additional requirements of the organization in order to meet**** all needs in the application. Just before we finish, we will begin a comprehensive series of tests on the entire application in order to upload it with a little number of problems as possible.
+Finally we uploaded the app to the server and everyone is tired but satisfied :)
 
 ## Task Management
 - [Main Task Board](https://github.com/arik-le/A-Home-For-Every-Child/projects/1)
