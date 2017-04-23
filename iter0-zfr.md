@@ -25,6 +25,8 @@ In iteration 2 we will continue to build the main screen after users login to th
 Finally we begin by recognizing the work with database of firebase.
 
 #### Iteration 3:
+We will start with the first construction of the secondary pages in the application, for example: building a page sending messages to the parent, creating a page displaying forms for the instructor, constructing a page adding and editing the manager's users, etc.
+We will also start to build the algorithms and functions which we will be involved in the development of the system.  Finally, after studying in the previous iteration about firebase database, we will begin building the application's database.
 
 
 #### Iteration 4:
