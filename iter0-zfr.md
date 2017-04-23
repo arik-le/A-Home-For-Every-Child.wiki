@@ -9,9 +9,11 @@ After our meeting with representatives of the organization we built an SRS requi
 - The third issue in this iteration is to devide team roles,create task mangment tools to make a user stories, preparing the user manual and the development menual decomantions, create the prototype of the system and visualize the interface in each of the parameters in our application by the requirements of the organization and To elaborate on the others iterations.
 - Finally, we will begin preparing the infrastructure for iteration 1.
 
-
-
 ## Team Roles
+- [royok17](https://github.com/royok17) - The representative of the team who always in contact with the organization and is also manage the schedule time of the development.
+- [gaiMaimoni](https://github.com/gaiMaimoni) - The "brain behind the scene" responsibilty of building the complexity algurithms in the system. 
+- [arik-le](https://github.com/arik-le) - The project's safety officer - responsible for checking the performance of the tasks according to the schedule and performing the tests of the system.
+- [michael-ga](https://github.com/michael-ga) - The team's design artist - responsible for everything that related to design of the application and is also responsible for building properly for the convenience of the users
 
 ## Task Management
 - [Main Task Board](https://github.com/arik-le/A-Home-For-Every-Child/projects/1)
