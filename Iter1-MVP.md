@@ -1,0 +1,2 @@
+### Iteration Goals 
+In this iteration, we will start building the system's main page, which is the user's login page to the system, which will require another task for us to start working on client-server programming. We will also start building the main screen of the application after connecting each of our types of users: home page for parents / teachers, home page for guides/ social workers and home page for the administrator.
