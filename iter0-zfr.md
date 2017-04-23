@@ -9,6 +9,32 @@ After our meeting with representatives of the organization we built an SRS requi
 - The third issue in this iteration is to devide team roles,create task mangment tools to make a user stories, preparing the user manual and the development menual decomantions, create the prototype of the system and visualize the interface in each of the parameters in our application by the requirements of the organization and To elaborate on the others iterations.
 - Finally, we will begin preparing the infrastructure for iteration 1.
 
+ ### Checklist for Itartion 0:
+
+#### Knowledge of work tools and development environment:
+   - [x] basic information on Angular 2.0 for example: nodejs,open components etc'...
+   - [x] develop a trial page (private exercise 2) with Angular 2.0
+   - [x] upload a trial page to firebase (also private exercise 2)
+   - [ ] Get started with Angular 2.0.
+#### Writing documents:
+   - [x] write SRS decomantion
+   - [x] write SDS decomantion.
+   - [x] write user manual decomantion.
+   - [ ] write developer manual decomantion.
+#### preparing Itration 0:
+   - [x] explain iteration goals.
+   - [x] describe team roles.
+   - [x] create task managment - product backlog.
+   - [x] open correctly issues with the right labels.
+   - [x] set a total estimation
+   - [x] create user stories
+   - [x] describe meeting summary
+   - [ ] Retrospective
+   - [ ] Build additional iterations and set general tasks
+
+#### preparing the infrastructure for iteration 1
+   - [ ] create new page for Iterarion 1
+
 
 ## Team Roles
 
