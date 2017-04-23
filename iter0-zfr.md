@@ -13,7 +13,7 @@ After our meeting with representatives of the organization we built an SRS requi
 - [royok17](https://github.com/royok17) - The representative of the team who always in contact with the organization and also responsibilty to manage the schedule time of the development.
 - [gaiMaimoni](https://github.com/gaiMaimoni) - The "brain behind the scene" responsibilty of building the complexity algurithms in the system. 
 - [arik-le](https://github.com/arik-le) - The project's safety officer - responsible for checking the performance of the tasks according to the schedule and performing the tests of the system.
-- [michael-ga](https://github.com/michael-ga) - The team's design artist - responsible for everything that related to design of the application and is also responsible for building properly for the convenience of the users
+- [michael-ga](https://github.com/michael-ga) - The team's design artist - responsible for everything related to the app design ,responsible also for building the application according to user convenience.
 
 ## Next Iterations
 
