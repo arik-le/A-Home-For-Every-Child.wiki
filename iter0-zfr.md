@@ -12,7 +12,7 @@ Finally, we will begin preparing the infrastructure for iteration 1.
 ## Team Roles
 
 ## Task Management
-- Main Task Board (https://github.com/arik-le/A-Home-For-Every-Child/projects/1)
+- [Main Task Board](https://github.com/arik-le/A-Home-For-Every-Child/projects/1)
 - Product Backlog 
 - issuesBug Report 
 
