@@ -58,6 +58,7 @@ guide will be able to post updates about every child in his club house.
 
 ## Documentation
 [user manual](https://github.com/arik-le/A-Home-For-Every-Child/wiki/User-Manual)
+
 Relevant docs. diagrams
 
 ## Meeting Summaries
