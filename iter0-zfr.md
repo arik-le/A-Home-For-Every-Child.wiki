@@ -15,6 +15,15 @@ After our meeting with representatives of the organization we built an SRS requi
 - [arik-le](https://github.com/arik-le) - The project's safety officer - responsible for checking the performance of the tasks according to the schedule and performing the tests of the system.
 - [michael-ga](https://github.com/michael-ga) - The team's design artist - responsible for everything that related to design of the application and is also responsible for building properly for the convenience of the users
 
+## Next Iterations
+
+#### Iteration 1:
+In this iteration, we will start building the system's main page, which is the user's login page to the system, which will require another task for us to start working on client-server programming. We will also start building the main screen of the application after connecting each of our types of users: home page for parents / teachers, home page for guides/ social workers and home page for the administrator.
+
+#### Iteration 2:
+
+
+
 ## Task Management
 - [Main Task Board](https://github.com/arik-le/A-Home-For-Every-Child/projects/1)
 - [issues-Product Backlog](https://github.com/arik-le/A-Home-For-Every-Child/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Abacklog%20)
@@ -60,7 +69,8 @@ During our last meeting with the organization, we showed our SRS document and sy
 Summary: main application concept changed, due to change of the requirements.
 
 ## Retrospective
-
+(להכניס אב טיפוס)
 ### Process, Methods & Tools
+
 
 ## Next [Iter1-MVP](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1-MVP) Planning
