@@ -67,8 +67,8 @@ Finally we uploaded the app to the server and everyone is tired but satisfied :)
 ## Documentation
 - [SRS-decomantion](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/SRS%20-%20Home%20for%20every%20Child.docx)
 - [SDS-decomantion](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds)
-- [user manual](https://github.com/arik-le/A-Home-For-Every-Child/wiki/User-Manual)
-- [developer manual](https://github.com/arik-le/A-Home-For-Every-Child/wiki)
+- [User manual](https://github.com/arik-le/A-Home-For-Every-Child/wiki/User-Manual)
+- [Developer manual](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Developer-Manual)
 
 ## Meeting Summaries
 Date 05/04/17
