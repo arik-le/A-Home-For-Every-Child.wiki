@@ -24,7 +24,7 @@ the menu will consist of 3 parts: inbox,outbox,send massage.
 
 **outbox -** the section will hold the varius massages that the manager sent to a staff mamber.
 
-**send massage-** the manager can send a **private** massage to a staff member (guide/social-worker/teacher/parent),or **genaral** massages that will be sent to all parents in the child care facilty, he will need to fill a title and the content of the massage and at the end press 'send'. 
+**send massage-** the manager can send a **private** massage to a staff member (guide/social-worker/teacher/parent),or **genaral** massages that will be sent to all parents/teachers in the child care facilty, he will need to fill a title and the content of the massage and at the end press 'send'. 
 the user can cleen the entire massage by pressing the 'cleen' button.
 
 ![send private massage](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/prototype/administrator/%D7%9E%D7%A1%D7%9A%20%D7%A9%D7%9C%D7%99%D7%97%D7%AA%20%D7%94%D7%95%D7%93%D7%A2%D7%95%D7%AA%20%D7%90%D7%99%D7%A9%D7%99%D7%95%D7%AA-%20%D7%9E%D7%A0%D7%94%D7%9C.JPG)
