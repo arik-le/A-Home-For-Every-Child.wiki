@@ -27,6 +27,9 @@ _**Forgot Password:**_
 Every user can restore his password if needed.
 Press on 'Forgot Password' button. In the next screen just fill you email address and press on the 'Send' button. The password will be send to the user email that noted in the organization database.
 
+_**Logout:**_
+
+Pressing on 'Logout' will move the user to the Login page, and the user will be need to login in the next entrance.
 ## Users
 
 There are 3 types of users in the systems , each one has diffrent accesses and clearence , for more information enter
@@ -37,9 +40,7 @@ this [link](https://github.com/arik-le/A-Home-For-Every-Child/wiki/iter0-zfr#ret
 * [Guide/Social-Worker Manual](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Guide-Manual)
 * [Administrator Manual](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Adminstartor--Manual)
 
-_**Logout:**_
-
-Pressing on 'Logout' will move the user to the Login page, and the user will be need to login in the next entrance.
+---
 
 _**Technical Support and Bugs:**_
 
