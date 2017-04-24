@@ -14,7 +14,7 @@
    - [x] explain iteration goals.
    - [x] describe team roles.
    - [x] create task managment - product backlog.
-   - [ ] open correctly issues with the right labels.
+   - [x] open correctly issues with the right labels.
    - [x] set a total estimation
    - [x] create user stories
    - [x] describe meeting summary
