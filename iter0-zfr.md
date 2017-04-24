@@ -38,11 +38,12 @@ Finally we uploaded the app to the server and everyone is tired but satisfied :)
 - [issues-Product Backlog](https://github.com/arik-le/A-Home-For-Every-Child/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Abacklog%20)
 - [issues-Bug Report](https://github.com/arik-le/A-Home-For-Every-Child/issues?utf8=%E2%9C%93&q=is%3Aissue%20label%3Abug)
 
-#### links to [issues](../milestones/Iteration0%20-%20ZFR) and boards
+
 
 #### Total Estimation
 25/04/17
-#### Screen shots
+#### Screen shot of Task Board 
+![teskboard](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/prototype/taskBoard.PNG)
 
 ### User stories
 - Administrator will be able to log in into the system.
