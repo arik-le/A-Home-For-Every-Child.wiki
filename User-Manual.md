@@ -32,7 +32,7 @@ _**Logout:**_
 Pressing on 'Logout' will move the user to the Login page, and the user will be need to login in the next entrance.
 ## Users
 
-There are 3 types of users in the systems , each one has diffrent accesses and clearence , for more information enter
+There are 3 types of users in the systems , each one has diffrent access and clearance , for more information about the users enter
 this [link](https://github.com/arik-le/A-Home-For-Every-Child/wiki/iter0-zfr#retrospective).
 
 **_Users Manual_**
