@@ -84,7 +84,8 @@ Here is a prototype of our system. Our system is built into three types of syste
 The number of admin users will be at least one and at most 4. these users will be the people that responsiblity for all the child care facilities in the organization that they has a daily contact with each of them. Administrators will have the widest access to the system compared to other users. For example, the administrator is the only one who can add users, admin can create new child care facilities in addition and look at all the general messages of all the child care facilities in the organization.
 there is a link to the prototype of the administrator pages: [administrator-prototype](https://github.com/arik-le/A-Home-For-Every-Child/tree/master/prototype/administrator) 
  - #### guide:
-
+In comparison to administrator users, the number of guide users will range from 20-30 (there are about 15 clubs in the entire organization and each club has 1-2 guides). Guides have the option to send general messages to parents/teachers user and to see the forms that parents/teachers user have sent.
+there is a link to the prototype of the gudie pages: [guide-prototype](https://github.com/arik-le/A-Home-For-Every-Child/tree/master/prototype/guides)
 
 
 ## Next [Iter1-MVP](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1-MVP) Planning
