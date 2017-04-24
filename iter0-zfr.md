@@ -79,8 +79,9 @@ During our last meeting with the organization, we showed our SRS document and sy
 Summary: main application concept changed, due to change of the requirements.
 
 ## Retrospective
-(להכניס אב טיפוס)
-### Process, Methods & Tools
+Here is a prototype of our system. Our system is built into three types of system users:
+ - Administrator: The number of admin users will be at least one and at most 4. these users will be the people that responsiblity for all the child care facilities in the organization that they has a daily contact with each of them. 
+there is a link to the prototype of the administrator pages: [administrator-prototype](https://github.com/arik-le/A-Home-For-Every-Child/tree/master/prototype/administrator) 
 
 
 ## Next [Iter1-MVP](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1-MVP) Planning
