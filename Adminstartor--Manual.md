@@ -9,8 +9,8 @@ the app will be open first at the home page by default.
 
 _**Home page:**_
 
-at the home page the user can see photos, massages and more. 
-the user will be able to scroll up/down and see new posts regarding activities relavent to his child, also the user can delete the post if he desire.
+at the home page the manager can see photos, massages and more. 
+the manager will be able to scroll up/down and see new posts regarding activities around the organization, also the user can delete the post if he desire.
 
 ![Main Section](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/prototype/administrator/%D7%9E%D7%A1%D7%9A%20%D7%A8%D7%90%D7%A9%D7%99%20-%20%D7%9E%D7%A0%D7%94%D7%9C.JPG)
 
