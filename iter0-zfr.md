@@ -43,7 +43,7 @@ Finally we uploaded the app to the server and everyone is tired but satisfied :)
 #### Total Estimation
 25/04/17
 #### Screen shot of Task Board 
-![teskboard](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/prototype/taskBoard.PNG)
+![teskboard](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/prototype/main%20task%20board.JPG)
 
 ### User stories
 - Administrator will be able to log in into the system.
