@@ -85,7 +85,11 @@ The number of admin users will be at least one and at most 4. these users will b
 there is a link to the prototype of the administrator pages: [administrator-prototype](https://github.com/arik-le/A-Home-For-Every-Child/tree/master/prototype/administrator) 
  - #### guide:
 In comparison to administrator users, the number of guide users will range from 20-30 (there are about 15 clubs in the entire organization and each club has 1-2 guides). Guides have the option to send general messages to parents/teachers user and to see the forms that parents/teachers user have sent.
-there is a link to the prototype of the gudie pages: [guide-prototype](https://github.com/arik-le/A-Home-For-Every-Child/tree/master/prototype/guides)
+there is a link to the prototype of the guide pages: [guide-prototype](https://github.com/arik-le/A-Home-For-Every-Child/tree/master/prototype/guides)
+ - #### parent/teacher:
+This type of user has the largest number in our system. The number of users will be around 50-200 and maybe more (depending on the number of parents and teachers who really want to communicate through this application). These users will have the ability to see the children's experiences in the child care facility activities. as well they could send/receive general messages and personal messages from the guides and managers and they have the ability to submit forms and sharing the stuff of the child care facility.
+there is a link to the prototype of the parent/teacher pages: [parent/teacher -prototype](https://github.com/arik-le/A-Home-For-Every-Child/tree/master/prototype/parent-teacher)
+
 
 
 ## Next [Iter1-MVP](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1-MVP) Planning
