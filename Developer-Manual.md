@@ -15,7 +15,7 @@ The code is managed on 'github', and was written by the following languages:
 * HTML
 * AngularJS
 * CSS
-* PHP
+
 
 _**Debuging and Checking:**_
 
