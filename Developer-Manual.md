@@ -29,9 +29,9 @@ make sure you installed Angular properly.
 
 _**Versions:**_
 
-Each version will be numbered by A.B
+Each version will be numbered by A.X
 * A - The version number.
-* B - The number of fixed bugs.
+* X - The number of fixed bugs.
 
 
 _**Technical Support and Bugs**_
