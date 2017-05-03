@@ -2,7 +2,9 @@
 
 ## Introduction Document Goals
 
-This document specifies the formats in which we manage the system architecture. The purpose of this document is to organize the system diagrams, working on the charts assists in planning the various system components, interfaces and relations between them. Distribution departments – building the relations between the departments as simple as possible. Connections between the different layers - database, logic, users, GUI interface.
+This document specifies the formats in which we manage the system architecture. 
+The purpose of this document is to organize the system diagrams, working on the charts assists in planning the various system components, interfaces and relations between them. Distribution departments – building the relations between the departments as simple as possible. Connections between the different layers - database, logic, users, GUI interface.
+
 
 ### Main Goals 
 
@@ -12,6 +14,19 @@ This document specifies the formats in which we manage the system architecture. 
 * Avoid coding cumbersome.
 * Planning the system behavior to be organized and efficient.
 * Emphasis on developments advised to be of thought preceding the implementation.
+
+##### Table of content
+1. Capabilities - Description of the application capabilities and the functionality it will provide.
+2. Related Documentation - Links to related documents.
+3. UML Modeling - Description of the application structure using visual diagrams to show it's structure look show how the functionality will work and explain how the application will be deployed.
+CRC CARDS - describing the application structure.
+Sequence Diagram - demonstrates some of the functionality.
+Deployment diagram - explains how the application will be deployed.
+4. Persistence - describes how we will store the application data.
+5. Non-functional Requirements - describe non functional requirements we are referring to during the application writing.
+6. Risk management - Risk management table describe the potential risks and A suggestion how to prevent or minimize them.
+7. Security - description of the security level that our application will provide.
+
 
 ### Capabilities
 
