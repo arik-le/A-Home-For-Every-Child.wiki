@@ -43,9 +43,10 @@ As for the development process, we are going to use an Agile approach, for being
 ![AngularJ](http://helpacoder.com/wp-content/uploads/2015/07/angular.jpeg)
 ![Git Bash](https://git-for-windows.github.io/favicon.ico) 
 ![Moqups](http://www.devel360.it/wp-content/themes/John/images/partech/partech_4.jpg)
+![Visual studio code](https://code.visualstudio.com/images/favicon.ico)
 
 ### Development Enviroment
-visual studio code, angular2.
+the app will be written by angular2 Development Enviroment.
 
 ### Product Distribution
 
