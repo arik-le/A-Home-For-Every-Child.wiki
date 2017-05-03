@@ -93,3 +93,10 @@ there is a link to the prototype of the parent/teacher pages: [parent/teacher -p
 
 
 ## Next [Iter1-MVP](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1-MVP) Planning
+
+on the next iteration we will accomplish the next tasks:
+1. create log-in page screen.
+2. create parents/teachers  home page screen.
+3. create guides/ social workers  home page screen.
+4. create administrator  home page screen.
+
