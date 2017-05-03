@@ -7,23 +7,24 @@
 * Roy Oknin: - [royok17](https://github.com/royok17)
 
   about: gender: male, age:27, address: Givat Yearim, relationship status: single.
+  roy is a perfectionist , strong speaker , motivated and will never stop until he will get answers to problems. 
 
 * Gai Maimoni - [gaiMaimoni](https://github.com/gaiMaimoni)
 
   about: gender: male, age:28, address: Jerusalem-Pisgat Zeev, relationship status: single.
-
+  gai is a strong and highly skilled coder , capable of dealing with high complexity algorithems and methods.
 * Arik Levy - [arik-le](https://github.com/arik-le)
 
   about: gender: male, age:27, address: Jerusalem-Pat, relationship status: single. 
-
+  arik is an orginize person , the one who think about the "big picture" ,a team player with a can do atitude.
 * Michael Gabbay - [michael-ga](https://github.com/michael-ga)
 
   about: gender: male, age:25, address: Jerusalem-Katamonim, relationship status: married. 
-
+  michael is highly skilled programmer , have great knowladge in many programming languages, fast learner and team player.
 ***
 
 ### Team Diversity
-We are a team of 4 different people, one member is married , one athaist, we all came with  different points of view and ideas, and each one of our team have is own unique skills that contribute to the team to make the best product
+We are a team of 4 different people, one member is married , one is athaist, we all came with  different points of view and ideas, and each one of our team have is own unique skills that contribute to the team to make the best product
 ***
 
 ## Client
