@@ -36,7 +36,7 @@ Deployment diagram - explains how the application will be deployed.
 [7.](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds#security) Security - description of the security level that our application will provide.
 
 
-
+---
 
 ### Capabilities
 
