@@ -49,7 +49,7 @@ visual studio code, angular2.
 
 ### Product Distribution
 
-for the product distribution we use [Heroku](https://www.heroku.com/)
+for the product distribution we use [FireBase](https://firebase.google.com/)
 
 ### Version Control
 
