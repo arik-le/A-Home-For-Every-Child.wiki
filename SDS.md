@@ -16,7 +16,7 @@ This document specifies the formats in which we manage the system architecture.
 The purpose of this document is to organize the system diagrams, working on the charts assists in planning the various system components, interfaces and relations between them. Distribution departments – building the relations between the departments as simple as possible. Connections between the different layers - database, logic, users, GUI interface.
 
 
-#### Table of contents
+### Table of contents
 
 1. Capabilities - Description of the application capabilities and the functionality it will provide.
 2. Related Documentation - Links to related documents.
@@ -28,6 +28,8 @@ Deployment diagram - explains how the application will be deployed.
 5. Non-functional Requirements - describe non functional requirements we are referring to during the application writing.
 6. Risk management - Risk management table describe the potential risks and A suggestion how to prevent or minimize them.
 7. Security - description of the security level that our application will provide.
+
+
 
 
 ### Capabilities
