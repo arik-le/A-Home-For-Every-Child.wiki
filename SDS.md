@@ -18,16 +18,16 @@ The purpose of this document is to organize the system diagrams, working on the 
 
 ### Table of contents
 
-1. Capabilities - Description of the application capabilities and the functionality it will provide.
-2. Related Documentation - Links to related documents.
-3. UML Modeling - Description of the application structure using visual diagrams to show it's structure look show how the functionality will work and explain how the application will be deployed.
+[->](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds#capabilities)1. Capabilities - Description of the application capabilities and the functionality it will provide.
+[->](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds#related-documentation)2. Related Documentation - Links to related documents.
+[->](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds#uml-modeling)3. UML Modeling - Description of the application structure using visual diagrams to show it's structure look show how the functionality will work and explain how the application will be deployed.
 CRC CARDS - describing the application structure.
 Sequence Diagram - demonstrates some of the functionality.
 Deployment diagram - explains how the application will be deployed.
-4. Persistence - describes how we will store the application data.
-5. Non-functional Requirements - describe non functional requirements we are referring to during the application writing.
-6. Risk management - Risk management table describe the potential risks and A suggestion how to prevent or minimize them.
-7. Security - description of the security level that our application will provide.
+[->](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds#persistence)4. Persistence - describes how we will store the application data.
+[->](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds#non-functional-requirements)5. Non-functional Requirements - describe non functional requirements we are referring to during the application writing.
+[->](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds#risk-management)6. Risk management - Risk management table describe the potential risks and A suggestion how to prevent or minimize them.
+[->](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds#security)7. Security - description of the security level that our application will provide.
 
 
 
