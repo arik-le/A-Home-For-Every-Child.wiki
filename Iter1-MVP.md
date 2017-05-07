@@ -22,14 +22,14 @@ Our team is dynamic and issues are assigned on "as needed"-basis.
 
 ### Task Management
 
-links to issues and boards
+links to [issues](https://github.com/arik-le/A-Home-For-Every-Child/projects/1) and boards
 
 ### Total Estimation
 
 Until 14.5.17
 
 ### Screen shots
-
+![Iter1](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/%D7%9C%D7%9B%D7%99%D7%93%D7%942.PNG)
 ### Documentation
 
 * [ZFR](https://github.com/arik-le/A-Home-For-Every-Child/wiki/iter0-zfr)
@@ -39,7 +39,7 @@ Until 14.5.17
 
 ### Retrospective
 you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.firebaseapp.com/)
-#### Process, Methods & Tools
+
 
 ## Next [Iter2-Future X](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2---Future-X) Planning
 
