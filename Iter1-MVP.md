@@ -33,9 +33,7 @@ Until 14.5.17
 ### Documentation
 
 * [ZFR](https://github.com/arik-le/A-Home-For-Every-Child/wiki/iter0-zfr)
-
 * [Prototype](https://github.com/arik-le/A-Home-For-Every-Child/tree/master/prototype)
-
 * [SDS](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds)
 
 
