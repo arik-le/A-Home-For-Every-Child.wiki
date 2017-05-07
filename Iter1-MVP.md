@@ -1,2 +1,59 @@
 ### Iteration Goals 
-In this iteration, we will start building the system's main page, which is the user's login page to the system, which will require another task for us to start working on client-server programming. We will also start building the main screen of the application after connecting each of our types of users: home page for parents / teachers, home page for guides/ social workers and home page for the administrator.
+#### Initial Design
+
+* App Login Page
+* App Home page- parent/teacher
+* General Nav-Bar for all User types
+* App Massages Section
+
+#### Add the Functionality of:
+
+* Web user Authentication - the login page.
+* Home page button's configurations.
+* Create user-Objects.
+* Connect The Db to the app's Data.
+* Initial uploding objects and data to Firebase DB.
+* Initial fetching of objects from the Firebase DB .
+
+
+### Team Roles
+
+Our team is dynamic and issues are assigned on "as needed"-basis.
+
+### Task Management
+
+links to issues and boards
+
+### Total Estimation
+
+Until 14.5.17
+
+### Screen shots
+
+### Documentation
+
+Relevant docs. diagrams
+
+
+
+### Retrospective
+
+Process, Methods & Tools
+
+Next Iter2-Future-X Planning
+
+### In the next iteration we will work on: 
+
+#### Design
+
+* Guide/Social-Worker Home page
+* Guide/Social-Worker Massages Section.
+* Pesonal Massages box.
+* General Massages box.
+
+#### Functionalty
+
+* Send Massage to User
+* Recive Massage from User
+* Show all Massages per User
+
