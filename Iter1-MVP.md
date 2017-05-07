@@ -4,7 +4,7 @@
 * App Login Page
 * App Home page- parent/teacher
 * General Nav-Bar for all User types
-* App Massages Section
+* App Massages Section (optional)
 
 #### Add the Functionality of:
 
