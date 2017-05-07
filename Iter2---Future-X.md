@@ -41,22 +41,22 @@ Until 28.5.17
 you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.firebaseapp.com/)
 #### Process, Methods & Tools
 
-## Next [Iter2-Future X](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2---Future-X) Planning
+## Next [Iter3-Future Y](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2---Future-X) Planning
 
 ### In the next iteration we will work on: 
 
 #### Design
 
-* Guide/Social-Worker Home page
-* Guide/Social-Worker Massages Section.
-* Pesonal Massages box.
-* General Massages box.
+* 
+* 
+* 
+* 
 
 #### Functionalty
 
-* Send Massage to User
-* Recive Massage from User
-* Show all Massages per User
+* 
+* 
+* 
 
 
 
