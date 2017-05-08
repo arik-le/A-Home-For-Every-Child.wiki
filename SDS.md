@@ -55,8 +55,7 @@ Deployment diagram - explains how the application will be deployed.
 
 ## Related Documentation
 - [Risk Management](./inception#risk-management)
-- [[user manual]]
-- [[sds]]
+- [[User manual]]
 - [[SDS Review Summary]]
 
 
