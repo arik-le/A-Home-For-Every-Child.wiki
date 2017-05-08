@@ -57,7 +57,7 @@ Deployment diagram - explains how the application will be deployed.
 - [Risk Management](./inception#risk-management)
 - [[User manual]]
 - [[SDS Review Summary]]
-- [[SRS]]
+- [SRS](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/SRS%20-%20Home%20for%20every%20Child.docx)
 
 ## UML Modeling
 
