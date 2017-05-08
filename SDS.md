@@ -157,7 +157,7 @@ Timeline:
 * server send message to user "report added"
 
 **Generate a Statistic Report of Manager**
-![Statistic report](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/Generate%20a%20statistical%20report.jpg)
+![Statistic report](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/uploaded%20files/Generate%20a%20statistical%20report.jpg)
 
 Timeline:
 * Login to the site - authentication.
