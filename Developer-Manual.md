@@ -36,4 +36,4 @@ Each version will be numbered by A.X
 
 _**Technical Support and Bugs**_
 
-For any problem and technical support you can contact us with the contact details at the following page: [Team page](https://github.com/arik-le/A-Home-For-Every-Child/wiki/team).
+For any problem and technical support you can contact us with the contact details at the following page: [Team page](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Team-Page).
