@@ -46,7 +46,7 @@ As for the development process, we are going to use an Agile approach, for being
 ![Visual studio code](https://code.visualstudio.com/images/favicon.ico)
 
 ### Development Enviroment
-the app will be written by angular2 Development Enviroment.
+the app will be written by JavaScript Development Enviroment.
 
 ### Product Distribution
 
