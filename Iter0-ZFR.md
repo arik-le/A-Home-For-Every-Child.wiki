@@ -66,7 +66,7 @@ Finally we uploaded the app to the server and everyone is tired but satisfied :)
 - guide will be able to post updates about every child in his club house.
 
 ## Documentation
-- [SRS-documantion](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/SRS%20-%20Home%20for%20every%20Child.docx)
+- [SRS-documantion](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Software-Requirement-Specification)
 - [SDS-documantion](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds)
 - [User manual](https://github.com/arik-le/A-Home-For-Every-Child/wiki/User-Manual)
 - [Developer manual](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Developer-Manual)
