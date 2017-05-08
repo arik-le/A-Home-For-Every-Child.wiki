@@ -24,6 +24,7 @@ all you need to do is to save all the files you already edited. after you save a
 ## _**Debuging and Checking:**_
 
 to debug application you need to write issue with the With the appropriate label "bug" and assigned the people you want for debug. if this is you assign yourself. now For Debug we use the browser console (usually Google Chrome) to get into the console all you need to do is open the main html file "index.html" and then you need to press on F12 button. Clicking this button will open a small window on the right where the consule is located and from there you can begin to work on debugging.
+[](http://s.pictub.club/2017/05/09/7VdFhi.jpg)
 
 ## _**files system:**_
 
