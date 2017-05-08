@@ -40,7 +40,8 @@ As for the development process, we are going to use an Agile approach, for being
 ## Development
 
 ### Tools
-![Git Bash](https://git-for-windows.github.io/favicon.ico) 
+![JavaScript](https://appendto.com/wp-content/uploads/2016/05/javascript-420x168.png)
+![Git Bash](https://git-for-windows.github.io/img/gwindows_logo.png) 
 ![Moqups](http://www.devel360.it/wp-content/themes/John/images/partech/partech_4.jpg)
 ![Visual studio code](https://code.visualstudio.com/images/favicon.ico)
 
