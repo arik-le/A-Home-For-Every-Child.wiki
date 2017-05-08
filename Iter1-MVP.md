@@ -29,7 +29,7 @@ links to [issues](https://github.com/arik-le/A-Home-For-Every-Child/projects/1) 
 Until 14.5.17
 
 ### Screen shots
-![Iter1](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/%D7%9C%D7%9B%D7%99%D7%93%D7%942.PNG)
+![Iter1](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/uploaded%20files/%D7%9C%D7%9B%D7%99%D7%93%D7%942.PNG)
 ### Documentation
 
 * [ZFR](https://github.com/arik-le/A-Home-For-Every-Child/wiki/iter0-zfr)
