@@ -57,7 +57,7 @@ Deployment diagram - explains how the application will be deployed.
 - [Risk Management](./inception#risk-management)
 - [[User manual]]
 - [[SDS Review Summary]]
-
+- [[SRS]]
 
 ## UML Modeling
 
