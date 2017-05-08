@@ -53,10 +53,10 @@ the app will be written by JavaScript Development Enviroment.
 for the product distribution we use [FireBase](https://firebase.google.com/)
 
 ### Version Control
-
+Each version will be upload to github after deep testing for colision avoidence
 ![git](http://www.molecularecologist.com/wp-content/uploads/2013/11/github-logo.jpg)
 ### Coding Convention
-[JavaScript Style Guide](https://google.github.io/styleguide/javascriptguide.xml)
+our aplication will be written on [JavaScript Style convention](https://google.github.io/styleguide/javascriptguide.xml)
 ### Initial Architecture
 ![](http://s.pictub.club/2017/05/09/7VTtfF.jpg)
 ![](https://i.imgur.com/gj7aVMv.png)
