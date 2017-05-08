@@ -58,7 +58,9 @@ for the product distribution we use [FireBase](https://firebase.google.com/)
 ### Coding Convention
 [JavaScript Style Guide](https://google.github.io/styleguide/javascriptguide.xml)
 ### Initial Architecture
+![](http://s.pictub.club/2017/05/09/7VTtfF.jpg)
 ![](https://i.imgur.com/gj7aVMv.png)
+
 
 
 
