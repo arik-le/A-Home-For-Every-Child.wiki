@@ -1,5 +1,4 @@
 
-
 ### Team Members
 ***
 
@@ -20,25 +19,25 @@
 
   about: gender: male, age:25, address: Jerusalem-Katamonim, relationship status: married. 
   michael is highly skilled programmer , have great knowladge in many programming languages, fast learner and team player.
-***
+
 
 ### Team Diversity
 We are a team of 4 different people, one member is married , one is athaist, we all came with  different points of view and ideas, and each one of our team have is own unique skills that contribute to the team to make the best product
-***
 
-## Team Values
-***
+
+### Team Values
+
 1. Supporting each other 
 2. Coperative making desicions togeder
 3. Open minded people
 4. Behaving with integrity 
 
-## Team Communication
-***
+### Team Communication
+
 We discuss our development on Weekly meetings ,on the meetings we are setting goals, and working togeder on the same place.
 We have A whatsApp Group related to the project and we availible on our free time to discuss about any issue.
 in addition we use Git tools for communication and for version control.
-
+***
 ## Client
 * **A HOME FOR EVERY CHILD** 
   
