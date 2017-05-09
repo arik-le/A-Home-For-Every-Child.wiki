@@ -186,6 +186,12 @@ on Firebase database, using Json objects on the system.
 * only up to 20 General messages will be stored on database, personal messages will be removed only by the user.
 
 
+### Documention
+* always attach proper comments and add explanations on the code itself
+* add commits with git on every significant change made ,
+* use issues and task board to follow our progress and remains tasks.
+
+
 #### Risk Management
 
 |   | Risk  |  Type | Might cause | Treatment |  Probability | Severity | Results |
