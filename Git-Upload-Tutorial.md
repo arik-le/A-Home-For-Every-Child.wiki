@@ -5,7 +5,7 @@ In this tutorial we will see how to update the files in our repesority. This man
 - First of all, we will start cloning the repesority to PC.
 go to the [code page](https://github.com/arik-le/A-Home-For-Every-Child) of the project and click on the greem button in the right side of the screen.
 ![](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/git%20upload%20tutorial/clone%20button.JPG)
-now copy the URL addres and go to the folder you want to clone the repository - it could be any folder you wnat in your computer. open the cmd in the folder you want and put the command: git clone URL
+now copy the URL addres and go to the folder you want to clone the repository - it could be any folder you wnat in your computer. open the cmd in the folder you want and put the command: *git clone URL*
  
 ## uploading files 
 
@@ -17,7 +17,7 @@ after you open the 'git bash' all you need to do is to write a few commands for 
 - git init - initialized the represority 
 - git add . - add all files that you added to repesority
 - *git status - you dont have to write this command, this is only for see which files you added
-- git commit -m 'version <version number> uploaded by <username>' - upload commit that tell us who is the last person who updating the represority 
+- git commit -m 'version *version number* uploaded by *username*' - upload commit that tell us who is the last person who updating the represority 
 - git remote add origin
 - git push origin master - this command is push all the new files to the git,wait until it finish.
 
