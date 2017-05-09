@@ -6,4 +6,4 @@ go to the [code page](https://github.com/arik-le/A-Home-For-Every-Child) of the 
 now copy the URL addres and go to the folder you want to clone the repository - it could be any folder you wnat in your computer.
 
 - now go to your folder and open the git bash like in the image below.
-![]()
+![](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/git%20upload%20tutorial/openGit%20bash.jpg)
