@@ -7,6 +7,7 @@
 * Guide/Social-Worker Massages Section.
 * Pesonal Massages box.
 * General Massages box.
+* App Management page.
 
 #### Functionalty
 
