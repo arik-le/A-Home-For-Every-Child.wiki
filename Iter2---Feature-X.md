@@ -29,7 +29,7 @@ links to issues and boards
 Until 28.5.17
 
 ### Screen shots
-
+![iter2 ss](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/uploaded%20files/iter2.png)
 ### Documentation
 
 * [MVP](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1-MVP)
