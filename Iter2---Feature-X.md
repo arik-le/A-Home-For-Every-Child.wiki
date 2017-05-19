@@ -22,7 +22,7 @@ Our team is dynamic and issues are assigned on "as needed"-basis.
 
 ### Task Management
 
-links to issues and boards
+links to [issues](https://github.com/arik-le/A-Home-For-Every-Child/issues) and [tesk board](https://github.com/arik-le/A-Home-For-Every-Child/projects/1)
 
 ### Total Estimation
 
