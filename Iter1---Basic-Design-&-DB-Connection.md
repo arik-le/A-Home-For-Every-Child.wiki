@@ -1,3 +1,17 @@
+## Table of Contents
+* [Iteration Goals](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#iteration-goals)
+   - [Initial Design](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#initial-design)
+   - [Funcionality](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#add-the-functionality-of)
+* [Team Roles](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#team-roles)
+* [Task Management](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#task-management)
+* [Total Estimation](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#total-estimation)
+* [Screen Shots](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#screen-shots)
+* [Documantion](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#documentation)
+* [Retrospective](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#retrospective)
+* [Next Iteration](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#next-iter2-future-x-planning)
+
+
+***
 ### Iteration Goals 
 #### Initial Design
 
@@ -22,7 +36,7 @@ Our team is dynamic and issues are assigned on "as needed"-basis.
 
 ### Task Management
 
-links to [issues](https://github.com/arik-le/A-Home-For-Every-Child/projects/1) and boards
+links to [issues](https://github.com/arik-le/A-Home-For-Every-Child/projects/1) and [Project Board](https://github.com/arik-le/A-Home-For-Every-Child/projects/1)
 
 ### Total Estimation
 
