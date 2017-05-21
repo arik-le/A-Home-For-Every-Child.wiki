@@ -109,8 +109,46 @@ Author by: royok17
 all this scenrios are checked an verified.
 ***
 ### Retrospective
-
 you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.firebaseapp.com/)
+
+* planing VS Execution
+1. user autentication
+
+we have done setting all login functionality and commited validation with the DB before login,
+so that every user will be able to log in into the system successfully, include create user by administrator functioanlity.
+
+2. Initial Design
+
+* App Login Page - DONE
+* App Home page- parent/teacher:
+  main structure and components addedd - visality might be improved later.
+* General Nav-Bar for all User types - DONE
+* App Messages Section (optional) - 
+page structure and basic design adn read messages from DB was added.
+
+3. Functionality 
+
+* Home page button's configurations.
+* Create user-Objects -DONE.
+* Connect The Db to the app's Data - DONE.
+* Initial uploding objects and data to Firebase DB - DONE. 
+* Initial fetching of objects from the Firebase DB 
+DONE - we have learned to work with the live database and to push and pull objects correctly.
+that is the base we need to work and supply every functionality regarded to the DB.
+
+4. nothing to compare with recent iteration (iteration 0)
+
+
+* what was working well
+1. accomplish the  functionality of all what we have planned.
+2. make A good base for our application that will help next iterations.
+3. figure the best practice to work with the DB as early as possible.
+
+* what we need wo improve
+1. work more on the design and visuality during our coding to prevent duplicate work on next iterations
+2. communicate and work division - at first we struggled with our to divide our work and be syncronized
+but we found our best way to get over this and at the end of the iteration we started to work great togeder.
+
 ***
 ## Next [Iter2-Future X](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2---Future-X) Planning
 
