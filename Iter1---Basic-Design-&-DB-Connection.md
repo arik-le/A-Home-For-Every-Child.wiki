@@ -71,12 +71,13 @@ in this iteration we will focus on User and Admin CRC Cards.
 you can see the cards in this [Link](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds#crc-cards--class-diagrams).
 ### Points Summary
 
-*
-*
-*
-*
-*
+* Add an login page - 10 points
+* Deploy initial admin's setting page with basic working functionalities - 20 points
+* Creating basic database tree - 20 points
+* Save manually users on database - 10 points
+* Setting up the development environment - 10 points
 
+Total : 70 points
 ### code review
 
 During Iteration 1 we encountered a number of small problems such as: designing the login page, building the navbar, building the categories for each function in the system, and more ... because we are a team that usually work together, each one helped to each other in this problems.
