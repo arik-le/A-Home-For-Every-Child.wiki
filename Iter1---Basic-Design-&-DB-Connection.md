@@ -71,6 +71,20 @@ you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.
 
 ### Testing
 
+#### Scenario for testing.
+- US1 Administrator will be able to log in into the system.
+  * create administrator user in the system.
+  * add administrator user to database.
+  * user autentication with database. 
+- US2 Administrator will be able to add user to system
+  * check that administrator user could be able to create another user.
+  * check that administrator user could be able to add created user to database.
+- US9 parent-teacher wiil be able to log in into the system.
+  * add parent/teacher user to database.
+  * parent/teacher user autentication with database.
+  * Restrict permissions to parent/teacher user according to organization requirements.
+
+all this scenrios are checked an verified.
 ## Next [Iter2-Future X](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2---Future-X) Planning
 
 ### In the next iteration we will work on: 
