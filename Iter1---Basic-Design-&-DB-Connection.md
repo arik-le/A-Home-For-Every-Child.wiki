@@ -69,7 +69,13 @@ Until 14.5.17
 
 in this iteration we will focus on User and Admin CRC Cards.
 you can see the cards in this [Link](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds#crc-cards--class-diagrams).
+### Points Summary
 
+*
+*
+*
+*
+*
 ### Retrospective
 you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.firebaseapp.com/)
 
