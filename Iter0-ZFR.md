@@ -46,24 +46,24 @@ Finally we uploaded the app to the server and everyone is tired but satisfied :)
 ![teskboard](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/prototype/main%20task%20board.JPG)
 
 ### User stories
-US1 Administrator will be able to log in into the system.
-US2 Administrator will be able to add user to system.
-US3 Administrator will be able to remove user from system.
-US4 Administrator will be able to reset password to user.
-US5 Administrator will be able to add/remove a club house.
-US6 Administrator will be able to edit user/club house.
-US7 Administrator will be able to change user permissions.
-US8 Administrator will be able to delete messages.
+-US1 Administrator will be able to log in into the system.
+-US2 Administrator will be able to add user to system.
+-US3 Administrator will be able to remove user from system.
+-US4 Administrator will be able to reset password to user.
+-US5 Administrator will be able to add/remove a club house.
+-US6 Administrator will be able to edit user/club house.
+-US7 Administrator will be able to change user permissions.
+-US8 Administrator will be able to delete messages.
 
-US9 parent/teacher will be able to log in into the system.
-US10 parent will be able to watch new updates about his child.
-US11 parent/teacher will be able to read personal messages.
-US12 parent will be able to send feedback form about his child to the organization team.
+-US9 parent/teacher will be able to log in into the system.
+-US10 parent will be able to watch new updates about his child.
+-US11 parent/teacher will be able to read personal messages.
+-US12 parent will be able to send feedback form about his child to the organization team.
 
-US13 guide will be able to update child profile.
-US14 guide will be able to send personal messages to parents.
-US15 guide will be able to send general messages to parents.
-US16 guide will be able to post updates about every child in his club house.
+-US13 guide will be able to update child profile.
+-US14 guide will be able to send personal messages to parents.
+-US15 guide will be able to send general messages to parents.
+-US16 guide will be able to post updates about every child in his club house.
 
 ## Documentation
 - [SRS-documantion](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Software-Requirement-Specification)
