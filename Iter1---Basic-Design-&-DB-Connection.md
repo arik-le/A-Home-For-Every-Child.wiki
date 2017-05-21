@@ -13,6 +13,12 @@
 
 ***
 ### Iteration Goals 
+
+so far we work on this user stories:
+- US1 Administrator will be able to log in into the system.
+- US2 Administrator will be able to add user to system.
+- US9 parent-teacher wiil be able to log in into the system.
+
 #### Initial Design
 
 * App Login Page
