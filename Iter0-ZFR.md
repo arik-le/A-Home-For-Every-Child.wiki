@@ -92,7 +92,7 @@ there is a link to the prototype of the parent/teacher pages: [parent/teacher -p
 
 ### For now there is a [Link](https://bilyisr-242e7.firebaseapp.com/) to website(only login page).
      
-## Next [Iter1-MVP](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1-MVP) Planning
+## Next [Iter1-Basic Design & DB Connection](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection) Planning
 
 on the next iteration we will accomplish the next tasks:
 1. create log-in page screen.
