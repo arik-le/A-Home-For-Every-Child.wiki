@@ -111,7 +111,7 @@ all this scenrios are checked an verified.
 ### Retrospective
 you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.firebaseapp.com/)
 
-* planing VS Execution
+### planing VS Execution
 1. user autentication
 
 we have done setting all login functionality and commited validation with the DB before login,
@@ -139,12 +139,12 @@ that is the base we need to work and supply every functionality regarded to the 
 4. nothing to compare with recent iteration (iteration 0)
 
 
-* what was working well
+#### what was working well
 1. accomplish the  functionality of all what we have planned.
 2. make A good base for our application that will help next iterations.
 3. figure the best practice to work with the DB as early as possible.
 
-* what we need wo improve
+#### what we need wo improve
 1. work more on the design and visuality during our coding to prevent duplicate work on next iterations
 2. communicate and work division - at first we struggled with our to divide our work and be syncronized
 but we found our best way to get over this and at the end of the iteration we started to work great togeder.
