@@ -15,8 +15,6 @@
 * [Testing](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#testing)
 * [Next Iteration](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#next-iter2-future-x-planning)
 
-
-***
 ### Iteration Goals 
 ***
 so far we work on this user stories:
