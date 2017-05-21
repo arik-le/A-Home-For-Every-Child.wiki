@@ -7,6 +7,7 @@
 * [Total Estimation](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#total-estimation)
 * [Screen Shots](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#screen-shots)
 * [Documantion](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#documentation)
+* [CRC Cards](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-%26-DB-Connection/_edit#crc-cards)
 * [Retrospective](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#retrospective)
 * [Testing](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#testing)
 * [Next Iteration](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#next-iter2-future-x-planning)
@@ -60,6 +61,10 @@ Until 14.5.17
 * [Prototype](https://github.com/arik-le/A-Home-For-Every-Child/tree/master/prototype)
 * [SDS](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds)
 
+### CRC Cards 
+
+in this iteration we will focus on User and Admin CRC Cards
+you can see the cards in this [Link](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds#crc-cards--class-diagrams)
 
 ### Retrospective
 you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.firebaseapp.com/)
