@@ -84,8 +84,9 @@ Total : 70 points
 
 During Iteration 1 we encountered a number of small problems such as: designing the login page, building the navbar, building the categories for each function in the system, and more ... because we are a team that usually work together, each one helped to each other in this problems.
 
-I want to share with you a serious problem that i had at the beginning of development and this inability to synchronize our system with the firebase databse. after hours of sitting on the code I tried even use the site stackoverflow and finally arik-le found a good solution to the problem.
+I want to share with you a serious problem that i had at the beginning of development and this inability to synchronize our system with the firebase databse. after hours of sitting on the code I tried even use the site stackoverflow and finally, **arik-le** found a good solution to the problem.
 In this [issue](https://github.com/arik-le/A-Home-For-Every-Child/issues/50) you can see the problem sharing and the solution to it.
+
 Author by: royok17
 
 ### Testing
