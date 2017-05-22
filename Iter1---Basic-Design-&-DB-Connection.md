@@ -154,7 +154,7 @@ but we found our best way to get over this and at the end of the iteration we st
 ### Feedback from client
 Hello to our programmers, we are very pleased to hear that you are continuing to develop the application and we greatly appreciate your investment in this project. We have seen your prototype and future planning and we think that we are in the same Thoughts and that you really succeed to see what we're looking for.We look forward to hear about further  advancements.
 Best Riggards A-Home-For-Every-Child in Israel.
--send by 10.5.17
+- send by 10.5.17
 
 ## Next [Iter2-Future X](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2---Future-X) Planning
 
