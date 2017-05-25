@@ -13,6 +13,7 @@
 * [Code review](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-%26-DB-Connection/_edit#code-review)
 * [Retrospective](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#retrospective)
 * [Testing](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#testing)
+* [Client Feedback](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#feedback-from-client)
 * [Next Iteration](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#next-iter2-future-x-planning)
 ***
 ### Iteration Goals 
@@ -144,7 +145,7 @@ that is the base we need to work and supply every functionality regarded to the 
 2. make A good base for our application that will help next iterations.
 3. figure the best practice to work with the DB as early as possible.
 
-#### what we need wo improve
+#### what we need to improve
 1. work more on the design and visuality during our coding to prevent duplicate work on next iterations
 2. communicate and work division - at first we struggled with our to divide our work and be syncronized
 but we found our best way to get over this and at the end of the iteration we started to work great togeder.
