@@ -157,7 +157,7 @@ Hello to our programmers, we are very pleased to hear that you are continuing to
 Best Riggards A-Home-For-Every-Child in Israel.
 - received in 10.5.17
 
-## Next [Iter2-Future X](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2---Future-X) Planning
+## Next [Iter2-Future X](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2--Messages-Sections-and-DB-Objects) Planning
 
 ### In the next iteration we will work on: 
 
