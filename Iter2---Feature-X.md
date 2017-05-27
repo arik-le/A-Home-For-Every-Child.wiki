@@ -62,7 +62,7 @@ Until 28.5.17
 #### before:
 ![Iter2](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/uploaded%20files/iter2.png)
 #### after:
-![Iter2](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/uploaded%20files/iter1%20-%20after%20SS.jpg)
+![Iter2](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/uploaded%20files/iter2%20after.png)
 ***
 ### Documentation
 
@@ -82,7 +82,7 @@ you can see the cards in this [Link](https://github.com/arik-le/A-Home-For-Every
 * Deploy initial admin's fucionality for adding user and clubhouse - 20 points
 * Creating Users and Clubhouse tree - 20 points
 * Save manually clubhouse and their data on database - 10 points
-* Setting up the development environment - 10 points
+* Setting up the main page environment - 10 points
 
 Total : 70 points
 ***
@@ -166,16 +166,17 @@ Best Riggards A-Home-For-Every-Child in Israel.
 
 #### Design
 
-* Guide/Social-Worker Home page
-* Guide/Social-Worker Massages Section.
-* Pesonal Massages box.
-* General Massages box.
+* edit User page
+* edit clubHouse page.
+* General messages section.
+* Home page dynamic adding and edit.
 
 #### Functionalty
 
-* Send Massage to User
-* Recive Massage from User
-* Show all Massages per User
+* delete post from home page
+* delete/edit user
+* delete/edit club house
+* dividing the app for users types
 
 
 
