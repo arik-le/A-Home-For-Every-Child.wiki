@@ -91,7 +91,8 @@ Total : 70 points
 During Iteration 2 we encountered a number of small problems in: adding user to the db,adding messages to the users objects, and more ... because we are a team that usually work together, each one helped to each other in this problems.
 
 I want to share with you a serious problem that **arik-le** encountered when working on edit user page , when selecting a club house the users of this clubhouse apear but when selecting again a different club house the old users still apear.
-In this [issue](https://github.com/arik-le/A-Home-For-Every-Child/issues/60) you can see the problem shared in public.
+**royok17** checked the problem in the web and found a good solution.
+In this [issue](https://github.com/arik-le/A-Home-For-Every-Child/issues/60) you can see the problem and solution shared in public.
 
 Author: arik-le
 ***
