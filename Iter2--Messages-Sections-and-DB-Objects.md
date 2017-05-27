@@ -88,29 +88,29 @@ Total : 70 points
 ***
 ### Code review
 
-During Iteration 2 we encountered a number of small problems such as: designing the login page, building the navbar, building the categories for each function in the system, and more ... because we are a team that usually work together, each one helped to each other in this problems.
+During Iteration 2 we encountered a number of small problems in: adding user to the db,adding messages to the users objects, and more ... because we are a team that usually work together, each one helped to each other in this problems.
 
-I want to share with you a serious problem that i had at the beginning of development and this inability to synchronize our system with the firebase databse. after hours of sitting on the code I tried even use the site stackoverflow and finally, **arik-le** found a good solution to the problem.
-In this [issue](https://github.com/arik-le/A-Home-For-Every-Child/issues/50) you can see the problem sharing and the solution to it.
+I want to share with you a serious problem that **arik-le** encountered when working on edit user page , when selecting a club house the users of this clubhouse apear but when selecting again a different club house the old users still apear.
+In this [issue](https://github.com/arik-le/A-Home-For-Every-Child/issues/60) you can see the problem shared in public.
 
-Author by: royok17
+Author: arik-le
 ***
 ### Testing
 
 #### Scenario for testing.
-- US1 Administrator will be able to log in into the system.
-  * create administrator user in the system.
-  * add administrator user to database.
-  * user autentication with database. 
-- US2 Administrator will be able to add user to system
-  * check that administrator user could be able to create another user.
-  * check that administrator user could be able to add created user to database.
-- US9 parent-teacher wiil be able to log in into the system.
-  * add parent/teacher user to database.
-  * parent/teacher user autentication with database.
-  * Restrict permissions to parent/teacher user according to organization requirements.
+- US5 Administrator will be able to add/remove a club house.
+  * create club house in the system.
+  * add club house to database.
+  * check in database and app that club house is added. 
+- US11 parent/teacher will be able to read personal message
+  * send message to other user.
+  * check in the other user for reciveing that message.
+- US14 guide will be able to send personal messages to parents
+  * send message to other user.
+  * check in the other user for reciveing that message.
+  * check in guide outbox for that particular message.
 
-all this scenrios are checked an verified.
+update: 27.5.17 -> all this scenrios are checked an verified.
 ***
 ### Retrospective
 you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.firebaseapp.com/)
