@@ -160,7 +160,7 @@ Hello to our programmers, we are very pleased to hear that you are continuing to
 Best Riggards A-Home-For-Every-Child in Israel.
 - received in 10.5.17
 
-## Next [Iter3-Future Y](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2---Future-X) Planning
+## Next [Iter3-Future Y](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programing-on-users-types) Planning
 
 ### In the next iteration we will work on: 
 
