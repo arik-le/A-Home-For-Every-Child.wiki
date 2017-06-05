@@ -113,7 +113,6 @@ Author: arik-le
 update: 27.5.17 -> all this scenrios are checked an verified.
 ***
 ### Retrospective
-you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.firebaseapp.com/)
 
 ### planing VS Execution
 1. Send and Recive Messages
@@ -124,8 +123,6 @@ you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.
 2. User and ClubHouse Management
    another goal was to organize the user and clubhouse management  - to be able to add and edit users and to be able to add and edit clubhouse.
 adding both objects is done and working perfectly , edit user which means edit details for user and upload the changes to the Database or the abilty to delete the user from the app and from the DB, same for clubhouse . both options are mostly done - we need only to show the success operation (editing or deleting) on the app (visual).
-
-
 
 2. Initial Design
 
@@ -140,7 +137,6 @@ adding both objects is done and working perfectly , edit user which means edit d
 * add ClubHouse 
 * Main Page
 
-
 3. Functionality 
 
 * Send Private Message -DONE.
@@ -150,8 +146,6 @@ adding both objects is done and working perfectly , edit user which means edit d
 * Edit User- DONE. 
 * Add ClubHouse to the system -DONE. 
 * Edit ClubHouse - DONE. 
-
-
 
 4. nothing to compare with recent iteration (iteration 1)
 
@@ -166,7 +160,15 @@ adding both objects is done and working perfectly , edit user which means edit d
 2. improve the app visual apearence and make it more user friendly.
 
 ***
+### Deployment 
 
+we use firebase , you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.firebaseapp.com/)
+
+***
+### Process, Methods & Tools
+we all work on personal computers , using visual studion code to work on the app , our main programming language is JavaScript and we merge the codes with pull and push commands by using the git commands and commit them , we try to commit as much as understandable to other team members for better communicate.
+
+***
 ### Feedback from client
 Hello to our programmers, we are very pleased to hear that you are continuing to develop the application and we greatly appreciate your investment in this project. We have seen your prototype and future planning and we think that we are in the same Thoughts and that you really succeed to see what we're looking for.We look forward to hear about further  advancements.
 Best Riggards A-Home-For-Every-Child in Israel.
