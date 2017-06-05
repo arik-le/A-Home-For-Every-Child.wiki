@@ -133,7 +133,7 @@ adding both objects is done and working perfectly , edit user which means edit d
 * Clubhouse Management - add or edit(change details or delete) - DONE
 * Inbox - Done
 * Outbox- Done
-  #### main structure and components addedd - visality might be improved later.
+  #### main structure and components added - visality might be improved later.
 * add User
 * Edit User
 * Edit ClubHouse
@@ -153,7 +153,7 @@ adding both objects is done and working perfectly , edit user which means edit d
 
 
 
-4. nothing compareing with recent iteration (iteration 1)
+4. nothing to compare with recent iteration (iteration 1)
 
 
 #### what was working well
