@@ -14,6 +14,8 @@
 * [Retrospective](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2--Messages-Sections-and-DB-Objects#retrospective)
 * [Testing](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2--Messages-Sections-and-DB-Objects#testing)
 * [Client Feedback](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2--Messages-Sections-and-DB-Objects#feedback-from-client)
+*[Deployment](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2--Messages-Sections-and-DB-Objects#deployment)
+*[Process & Methods and Tools](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2--Messages-Sections-and-DB-Objects#process-methods--tools)
 * [Next Iteration](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2--Messages-Sections-and-DB-Objects#next-iter3-future-y-planning)
 ***
 ### Iteration Goals 
@@ -114,7 +116,9 @@ update: 27.5.17 -> all this scenrios are checked an verified.
 ***
 ### Retrospective
 
-### planing VS Execution
+you can see the end of iteration screen shot [Here](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2--Messages-Sections-and-DB-Objects#after)
+
+#### planing VS Execution
 1. Send and Recive Messages
    our main goal in this iteration was to add the abilty to send private messages between users , and even send general 
    messages to clubhouse's parents or teachers , we accomplished most of our goals , we still have issues with general 
@@ -124,30 +128,30 @@ update: 27.5.17 -> all this scenrios are checked an verified.
    another goal was to organize the user and clubhouse management  - to be able to add and edit users and to be able to add and edit clubhouse.
 adding both objects is done and working perfectly , edit user which means edit details for user and upload the changes to the Database or the abilty to delete the user from the app and from the DB, same for clubhouse . both options are mostly done - we need only to show the success operation (editing or deleting) on the app (visual).
 
-2. Initial Design
+3. Initial Design
 
-* User Management - add or edit(change details or delete) - DONE
-* Clubhouse Management - add or edit(change details or delete) - DONE
-* Inbox - Done
-* Outbox- Done
-  #### main structure and components added - visality might be improved later.
-* add User
-* Edit User
-* Edit ClubHouse
-* add ClubHouse 
-* Main Page
+     * User Management - add or edit(change details or delete) - DONE
+     * Clubhouse Management - add or edit(change details or delete) - DONE
+     * Inbox - Done
+     * Outbox- Done
+#### main structure and components added - visality might be improved later.
+     * add User
+     * Edit User
+     * Edit ClubHouse
+     * add ClubHouse 
+     * Main Page
 
-3. Functionality 
+4. Functionality 
 
-* Send Private Message -DONE.
-* Send General Message -DONE.
-* Show Messages - Inbox/Outbox -DONE.
-* Add User to the system -DONE. 
-* Edit User- DONE. 
-* Add ClubHouse to the system -DONE. 
-* Edit ClubHouse - DONE. 
+     * Send Private Message -DONE.
+     * Send General Message -DONE.
+     * Show Messages - Inbox/Outbox -DONE.
+     * Add User to the system -DONE. 
+     * Edit User- DONE. 
+     * Add ClubHouse to the system -DONE. 
+     * Edit ClubHouse - DONE. 
 
-4. nothing to compare with recent iteration (iteration 1)
+5. nothing to compare with recent iteration (iteration 1)
 
 
 #### what was working well
@@ -163,6 +167,10 @@ adding both objects is done and working perfectly , edit user which means edit d
 ### Deployment 
 
 we use firebase , you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.firebaseapp.com/)
+   #### For Login to the app use this details
+     
+     * Login Name: guest
+     * Password: 1
 
 ***
 ### Process, Methods & Tools
