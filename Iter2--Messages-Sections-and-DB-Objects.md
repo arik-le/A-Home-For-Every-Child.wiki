@@ -27,11 +27,10 @@ we will put relevent to this user stories:
 
 #### Design
 
-* Adminstrator  Home page
+* Adminstrator Home page
 * Adminstrator Massages Section.
 * Pesonal Massages box.
 * General Massages box.
-* App Management page.
 
 #### Functionalty
 
@@ -117,31 +116,44 @@ update: 27.5.17 -> all this scenrios are checked an verified.
 you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.firebaseapp.com/)
 
 ### planing VS Execution
-1. user autentication
+1. Send and Recive Messages
+   our main goal in this iteration was to add the abilty to send private messages between users , and even send general 
+   messages to clubhouse's parents or teachers , we accomplished most of our goals , we still have issues with general 
+   messages to all users in the clubhouse but we will be done with it soon .
 
-we have done setting all login functionality and commited validation with the DB before login,
-so that every user will be able to log in into the system successfully, include create user by administrator functioanlity.
+2. User and ClubHouse Management
+   another goal was to organize the user and clubhouse management  - to be able to add and edit users and to be able to add and edit clubhouse.
+adding both objects is done and working perfectly , edit user which means edit details for user and upload the changes to the Database or the abilty to delete the user from the app and from the DB, same for clubhouse . both options are mostly done - we need only to show the success operation (editing or deleting) on the app (visual).
+
+
 
 2. Initial Design
 
-* App Login Page - DONE
-* App Home page- parent/teacher:
-  main structure and components addedd - visality might be improved later.
-* General Nav-Bar for all User types - DONE
-* App Messages Section (optional) - 
-page structure and basic design adn read messages from DB was added.
+* User Management - add or edit(change details or delete) - DONE
+* Clubhouse Management - add or edit(change details or delete) - DONE
+* Inbox - Done
+* Outbox- Done
+  #### main structure and components addedd - visality might be improved later.
+* add User
+* Edit User
+* Edit ClubHouse
+* add ClubHouse 
+* Main Page
+
 
 3. Functionality 
 
-* Home page button's configurations.
-* Create user-Objects -DONE.
-* Connect The Db to the app's Data - DONE.
-* Initial uploding objects and data to Firebase DB - DONE. 
-* Initial fetching of objects from the Firebase DB 
-DONE - we have learned to work with the live database and to push and pull objects correctly.
-that is the base we need to work and supply every functionality regarded to the DB.
+* Send Private Message -DONE.
+* Send General Message -DONE.
+* Show Messages - Inbox/Outbox -DONE.
+* Add User to the system -DONE. 
+* Edit User- DONE. 
+* Add ClubHouse to the system -DONE. 
+* Edit ClubHouse - DONE. 
 
-4. nothing to compare with recent iteration (iteration 0)
+
+
+4. nothing compareing with recent iteration (iteration 1)
 
 
 #### what was working well
@@ -150,9 +162,8 @@ that is the base we need to work and supply every functionality regarded to the 
 3. figure the best practice to work with the DB as early as possible.
 
 #### what we need to improve
-1. work more on the design and visuality during our coding to prevent duplicate work on next iterations
-2. communicate and work division - at first we struggled with our to divide our work and be syncronized
-but we found our best way to get over this and at the end of the iteration we started to work great togeder.
+1. more testing of out functions and their effacts on the app.
+2. improve the app visual apearence and make it more user friendly.
 
 ***
 
