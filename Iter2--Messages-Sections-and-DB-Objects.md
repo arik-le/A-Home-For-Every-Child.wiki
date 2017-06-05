@@ -130,16 +130,18 @@ adding both objects is done and working perfectly , edit user which means edit d
 
 3. Initial Design
 
-     * User Management - add or edit(change details or delete) - DONE
-     * Clubhouse Management - add or edit(change details or delete) - DONE
-     * Inbox - Done
-     * Outbox- Done
-#### main structure and components added - visality might be improved later.
-     * add User
-     * Edit User
-     * Edit ClubHouse
-     * add ClubHouse 
-     * Main Page
+     * User Management - add or edit(change details or delete) - DONE.
+     * Clubhouse Management - add or edit(change details or delete) - DONE.
+     * Inbox - Done.
+     * Outbox- Done.
+
+#### main structure and components added - visality might be improved later:
+
+       * Add User.
+       * Edit User.
+       * Edit ClubHouse.
+       * Add ClubHouse. 
+       * Main Page.
 
 4. Functionality 
 
@@ -167,7 +169,8 @@ adding both objects is done and working perfectly , edit user which means edit d
 ### Deployment 
 
 we use firebase , you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.firebaseapp.com/)
-   #### For Login to the app use this details
+
+ #### For Login to the app use this details:
      
      * Login Name: guest
      * Password: 1
