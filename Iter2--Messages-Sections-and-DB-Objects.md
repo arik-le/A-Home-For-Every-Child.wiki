@@ -132,16 +132,13 @@ adding both objects is done and working perfectly , edit user which means edit d
 
      * User Management - add or edit(change details or delete) - DONE.
      * Clubhouse Management - add or edit(change details or delete) - DONE.
-     * Inbox - Done.
-     * Outbox- Done.
-
- **main structure and components added - visality might be improved later:**
-
-       * Add User.
-       * Edit User.
-       * Edit ClubHouse.
-       * Add ClubHouse. 
-       * Main Page.
+     * Inbox - DONE.
+     * Outbox - DONE.
+      * Add User - DONE.
+      * Edit User - DONE.
+      * Edit ClubHouse - DONE.
+      * Add ClubHouse - DONE.
+      * Main Page  - DONE.
 
 4. Functionality 
 
