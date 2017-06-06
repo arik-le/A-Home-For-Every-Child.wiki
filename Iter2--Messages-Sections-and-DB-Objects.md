@@ -178,7 +178,7 @@ we all work on personal computers , using visual studion code to work on the app
 
 ***
 ### Feedback from client
-Hello to our programmers, we saw your prototype that you sended to us and the app look really good. we really appriciate if you could add an image into the general messages section. we think that work in desighn is needed but we like the idea behind the project. we so appriciate your hard work.
+Hello to our programmers, we saw the prototype that you sended to us and the app look really good. we really appriciate if you could add an image into the general messages section. we think that work in desighn is needed but we like the idea behind the project. we so appriciate your hard work.
 Best Riggards A-Home-For-Every-Child in Israel.
 - received in 25.5.17
 
