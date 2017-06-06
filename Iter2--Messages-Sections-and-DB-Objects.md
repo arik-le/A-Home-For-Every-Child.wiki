@@ -178,9 +178,9 @@ we all work on personal computers , using visual studion code to work on the app
 
 ***
 ### Feedback from client
-Hello to our programmers, we are very pleased to hear that you are continuing to develop the application and we greatly appreciate your investment in this project. We have seen your prototype and future planning and we think that we are in the same Thoughts and that you really succeed to see what we're looking for.We look forward to hear about further  advancements.
+Hello to our programmers, we saw your prototype that you sended to us and the app look really good. we really appriciate if you could add an image into the general messages section. we think that work in desighn is needed but we like the idea behind the project. we so appriciate your hard work.
 Best Riggards A-Home-For-Every-Child in Israel.
-- received in 10.5.17
+- received in 25.5.17
 
 ## Next [Iter3-Future Y](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types) Planning
 
