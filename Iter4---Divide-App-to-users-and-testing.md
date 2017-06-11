@@ -1,1 +1,161 @@
-1
+## Table of Contents
+***
+* [Iteration Goals](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#iteration-goals)
+   - [Initial Design](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#initial-design)
+   - [Funcionality](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#add-the-functionality-of)
+* [Team Roles](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#team-roles)
+* [Task Management](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#task-management)
+* [Total Estimation](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#total-estimation)
+* [Screen Shots](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#screen-shots)
+* [Documantion](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#documentation)
+* [CRC Cards](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-%26-DB-Connection/_edit#crc-cards)
+* [Points summary](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#points-summary)
+* [Code review](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-%26-DB-Connection/_edit#code-review)
+* [Retrospective](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#retrospective)
+* [Testing](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#testing)
+* [Client Feedback](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#feedback-from-client)
+* [Next Iteration](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#next-iter2-future-x-planning)
+***
+### Iteration Goals 
+
+we will put relevent to this user stories:
+- US5 Administrator will be able to add/remove a club house.
+- US15 guide will be able to send general messages to parents.
+- US8 Administrator will be able to delete messages.
+
+
+#### Design
+
+* Design app for each particular user.
+* social worker multi choosing for clubhouse.
+* improve general message box and image upload.
+* change nav-bar to manager/social-worker.
+
+#### Functionalty
+
+* social worker multi choosing for clubhouse
+* manager gets all clubhouse objects
+* testing the app extensively
+* dividing the app for users types
+
+***
+### Team Roles
+
+- [arik-le](https://github.com/arik-le) - Scrum Master.
+- [royok17](https://github.com/royok17) - Product owner - in charge of contact with the clients.
+- [gaiMaimoni](https://github.com/gaiMaimoni) - Code Developer  . 
+- [michael-ga](https://github.com/michael-ga) - Design architect.
+
+***
+### Task Management
+
+links to [issues](https://github.com/arik-le/A-Home-For-Every-Child/projects/1) and [Project Board](https://github.com/arik-le/A-Home-For-Every-Child/projects/1)
+***
+### Total Estimation
+
+Until 11.6.17
+***
+### Screen shots
+
+#### before:
+![Iter3](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/uploaded%20files/iter2%20after.png)
+#### after:
+![Iter3](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/uploaded%20files/iter3%20after.png)
+***
+### Documentation
+* [Iteration 2](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2--Messages-Sections-and-DB-Objects)
+* [MVP](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection)
+* [ZFR](https://github.com/arik-le/A-Home-For-Every-Child/wiki/iter0-zfr)
+* [Prototype](https://github.com/arik-le/A-Home-For-Every-Child/tree/master/prototype)
+* [SDS](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds)
+***
+### CRC Cards 
+
+in this iteration we will focus on User and Admin CRC Cards.
+you can see the cards in this [Link](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds#crc-cards--class-diagrams).
+***
+### Points Summary
+
+* Add an general message to main page - dynamic adding - 10 points
+* deploy images to firebase database when sending general message - 20 points
+* removing Users and Clubhouse trees - 20 points
+* adding loader to login page - 10 points
+
+
+Total : 60 points
+***
+### Code review
+
+During Iteration 3 we encountered a number of small problems such as: deleting users who are associated to a clubhouse when deleteting that particular clubhouse , appending messages to the main page dynamicly and more ... because we are a team that usually work together, each one helped to each other in this problems.
+
+when **arik-le** was working on the upload image - he encountered a problam , after uploading the image the src path could not be cleared , luckly **royok17** add a good solution - here is the bug and the solution - [Link](https://github.com/arik-le/A-Home-For-Every-Child/issues/65)
+
+Author by: arik-le
+***
+### Testing
+
+#### Scenario for testing.
+- US5 Administrator will be able to remove a club house.
+  * enter edit clubhouse section.
+  * select clubhouse and press delete.
+  * check if removed from clubhouse tree in DB. 
+- US15 guide will be able to send general messages to parents.
+  * enter send message section.
+  * choose send general message and select clubhouse.
+  * input data to the fields and press send message.
+  * check if the parents got the message by checking their user's genMessage list.
+- US8 Administrator will be able to delete messages.
+  * scroll in the main page and select message
+  * press delete button.
+  * check if deleted from the genMessage list.
+
+all this scenrios are checked an verified.
+***
+### Retrospective
+you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.firebaseapp.com/)
+**ROY CHECK IT AND IMPROVE!!!!**
+### planing VS Execution
+1. General Messages - in this iteration we worked on the generals messages to all clubhouse users (parents/teachers) , 
+   also we added dynamicly the messages in the home page , we acomplished all we wanted to do here , still have little problems in the image function but we will finish it soon.
+**ROY CHECK IT AND IMPROVE!!!!**
+2. Initial Design
+
+* Edit User - DONE
+* Edit Clubhouse - DONE
+* Send Message- DONE
+* Main Page - DONE
+
+**ROY CHECK IT AND IMPROVE**
+3. Functionality 
+
+* Delete User - DONE.
+* Edit user details -DONE.
+* Delete ClubHouse - DONE.
+* Edit clubhouse details - DONE. 
+* Send general message - DONE.
+
+**ROY CHECK IT AND IMPROVE!!!!**
+4. nothing to compare with recent iteration (iteration 2)
+
+**ROY CHECK IT AND IMPROVE!!!!**
+#### what was working well
+1. accomplish the  functionality of all what we have planned.
+2. make A good base for our application that will help next iterations.
+3. figure the best practice to work with the DB as early as possible.
+**ROY CHECK IT AND IMPROVE**
+#### what we need to improve
+1. better design and more unified to all app.
+2. improve our code quality and make a code quality check.
+*
+
+***
+
+### Feedback from client
+**ROY CHECK IT AND IMPROVE!!!!**
+Hello to our programmers, we are very pleased to hear that you are continuing to develop the application and we greatly appreciate your investment in this project. We have seen your prototype and future planning and we think that we are in the same Thoughts and that you really succeed to see what we're looking for.We look forward to hear about further  advancements.
+Best Riggards A-Home-For-Every-Child in Israel.
+- received in 10.5.17
+
+**FINISHHHHH !!**
+
+
