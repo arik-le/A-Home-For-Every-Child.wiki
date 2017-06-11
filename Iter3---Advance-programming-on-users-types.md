@@ -20,10 +20,9 @@
 
 we will put relevent to this user stories:
 - US5 Administrator will be able to add/remove a club house.
-- US6 Administrator will be able to edit user/club house.
-- US7 Administrator will be able to change user permissions.
-- US11 parent/teacher will be able to read personal messages.
-- US14 guide will be able to send personal messages to parents.
+- US15 guide will be able to send general messages to parents.
+- US8 Administrator will be able to delete messages.
+
 
 #### Design
 
