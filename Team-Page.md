@@ -14,7 +14,7 @@
 * Arik Levy - [arik-le](https://github.com/arik-le)
 
   about: gender: male, age:27, address: Jerusalem-Pat, relationship status: single. 
-  arik is an orginize person , the one who think about the "big picture" ,a team player with a can do atitude.
+  arik is very organize person , the person who thinks about the "big picture" ,a team player with a can do atitude.
 * Michael Gabbay - [michael-ga](https://github.com/michael-ga)
 
   about: gender: male, age:25, address: Jerusalem-Katamonim, relationship status: married. 
