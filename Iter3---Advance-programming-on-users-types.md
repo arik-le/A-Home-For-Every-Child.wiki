@@ -1,20 +1,20 @@
 ## Table of Contents
 ***
-* [Iteration Goals](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#iteration-goals)
-   - [Initial Design](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#initial-design)
-   - [Funcionality](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#add-the-functionality-of)
-* [Team Roles](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#team-roles)
-* [Task Management](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#task-management)
-* [Total Estimation](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#total-estimation)
-* [Screen Shots](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#screen-shots)
-* [Documantion](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#documentation)
-* [CRC Cards](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-%26-DB-Connection/_edit#crc-cards)
-* [Points summary](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#points-summary)
-* [Code review](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-%26-DB-Connection/_edit#code-review)
-* [Retrospective](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#retrospective)
-* [Testing](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#testing)
-* [Client Feedback](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#feedback-from-client)
-* [Next Iteration](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#next-iter2-future-x-planning)
+* [Iteration Goals](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#iteration-goals)
+   - [ Design](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#design)
+   - [Funcionality](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#functionalty)
+* [Team Roles](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#team-roles)
+* [Task Management](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#task-management)
+* [Total Estimation](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#total-estimation)
+* [Screen Shots](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#screen-shots)
+* [Documantion](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#documentation)
+* [CRC Cards](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#crc-cards)
+* [Points summary](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#points-summary)
+* [Code review](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#code-review)
+* [Retrospective](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#retrospective)
+* [Testing](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#testing)
+* [Client Feedback](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#feedback-from-client)
+* [Next Iteration](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#next-iter3-feature-z-planning)
 ***
 ### Iteration Goals 
 
@@ -115,11 +115,11 @@ all this scenrios are checked an verified.
 ***
 ### Retrospective
 you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.firebaseapp.com/)
-**ROY CHECK IT AND IMPROVE**
+**ROY CHECK IT AND IMPROVE!!!!**
 ### planing VS Execution
 1. General Messages - in this iteration we worked on the generals messages to all clubhouse users (parents/teachers) , 
    also we added dynamicly the messages in the home page , we acomplished all we wanted to do here , still have little problems in the image function but we will finish it soon.
-**ROY CHECK IT AND IMPROVE**
+**ROY CHECK IT AND IMPROVE!!!!**
 2. Initial Design
 
 * Edit User - DONE
@@ -136,10 +136,10 @@ you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.
 * Edit clubhouse details - DONE. 
 * Send general message - DONE.
 
-**ROY CHECK IT AND IMPROVE**
+**ROY CHECK IT AND IMPROVE!!!!**
 4. nothing to compare with recent iteration (iteration 2)
 
-**ROY CHECK IT AND IMPROVE*
+**ROY CHECK IT AND IMPROVE!!!!**
 #### what was working well
 1. accomplish the  functionality of all what we have planned.
 2. make A good base for our application that will help next iterations.
@@ -153,12 +153,13 @@ you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.
 ***
 
 ### Feedback from client
-**ROY ADD AND CHANGE **
+**ROY CHECK IT AND IMPROVE!!!!**
+
 Hello to our programmers, we are very pleased to hear that you are continuing to develop the application and we greatly appreciate your investment in this project. We have seen your prototype and future planning and we think that we are in the same Thoughts and that you really succeed to see what we're looking for.We look forward to hear about further  advancements.
 Best Riggards A-Home-For-Every-Child in Israel.
 - received in 10.5.17
 
-## Next [Iter3-Future Z](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter4---Divide-App-to-users-and-testing) Planning
+## Next [Iter3-Feature Z](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter4---Divide-App-to-users-and-testing) Planning
 
 ### In the next iteration we will work on: 
 
