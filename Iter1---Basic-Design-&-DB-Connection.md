@@ -16,9 +16,10 @@
 * [Client Feedback](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#feedback-from-client)
 * [Next Iteration](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#next-iter2-future-x-planning)
 ***
-### Iteration Goals 
+## Iteration Goals 
+In this iteration we will focus on bulding a template design of the app, also we will work on the login page and build initial Database system.
 
-so far we work on this user stories:
+we will put relevent to this user stories:
 - US1 Administrator will be able to log in into the system.
 - US2 Administrator will be able to add user to system.
 - US9 parent-teacher wiil be able to log in into the system.
@@ -40,40 +41,40 @@ so far we work on this user stories:
 * Initial fetching of objects from the Firebase DB .
 
 ***
-### Team Roles
+## Team Roles
 
 - [royok17](https://github.com/royok17) - The representative of the team who always in contact with the organization and also responsibilty to manage the schedule time of the development.
 - [gaiMaimoni](https://github.com/gaiMaimoni) - The "brain behind the scene" responsibilty of building the complexity algurithms in the system. 
 - [arik-le](https://github.com/arik-le) - The project's safety officer - responsible for checking the performance of the tasks according to the schedule and performing the tests of the system.
 - [michael-ga](https://github.com/michael-ga) - The team's design artist - responsible for everything related to the app design ,responsible also for building the application according to user convenience.
 ***
-### Task Management
+## Task Management
 
 links to [issues](https://github.com/arik-le/A-Home-For-Every-Child/projects/1) and [Project Board](https://github.com/arik-le/A-Home-For-Every-Child/projects/1)
 ***
-### Total Estimation
-
+## Total Estimation
+2 weeks.
 Until 14.5.17
 ***
-### Screen shots
+## Screen shots
 
 #### before:
 ![Iter1](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/uploaded%20files/%D7%9C%D7%9B%D7%99%D7%93%D7%942.PNG)
 #### after:
 ![Iter1](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/uploaded%20files/iter1%20-%20after%20SS.jpg)
 ***
-### Documentation
+## Documentation
 
 * [ZFR](https://github.com/arik-le/A-Home-For-Every-Child/wiki/iter0-zfr)
 * [Prototype](https://github.com/arik-le/A-Home-For-Every-Child/tree/master/prototype)
 * [SDS](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds)
 ***
-### CRC Cards 
+## CRC Cards 
 
 in this iteration we will focus on User and Admin CRC Cards.
 you can see the cards in this [Link](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds#crc-cards--class-diagrams).
 ***
-### Points Summary
+## Points Summary
 
 * Add an login page - 10 points
 * Deploy initial admin's setting page with basic working functionalities - 20 points
@@ -83,7 +84,7 @@ you can see the cards in this [Link](https://github.com/arik-le/A-Home-For-Every
 
 Total : 70 points
 ***
-### Code review
+## Code review
 
 During Iteration 1 we encountered a number of small problems such as: designing the login page, building the navbar, building the categories for each function in the system, and more ... because we are a team that usually work together, each one helped to each other in this problems.
 
@@ -92,7 +93,7 @@ In this [issue](https://github.com/arik-le/A-Home-For-Every-Child/issues/50) you
 
 Author by: royok17
 ***
-### Testing
+## Testing
 
 #### Scenario for testing.
 - US1 Administrator will be able to log in into the system.
@@ -109,8 +110,11 @@ Author by: royok17
 
 all this scenrios are checked an verified.
 ***
-### Retrospective
+
+## Deployment
 you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.firebaseapp.com/)
+***
+## Retrospective
 
 ### planing VS Execution
 1. user autentication
@@ -151,12 +155,27 @@ that is the base we need to work and supply every functionality regarded to the 
 but we found our best way to get over this and at the end of the iteration we started to work great togeder.
 
 ***
-
-### Feedback from client
+## Lecture implementation
+In this iteration we worked a lot on imagine how the database will be , we implemented a trees to check how the DB works at firebase, and checks how to extract or insert data to that DB , after a lot of reading we add a success on storing users in the DB for our login method , what we implemented from the Lecture was team work and deep research on what we need, we were very glad with this results and we agreed to continue with this path.
+***
+## Feedback from client
 Hello to our programmers, we are very pleased to hear that you are continuing to develop the application and we greatly appreciate your investment in this project. We have seen your prototype and future planning and we think that we are in the same Thoughts and that you really succeed to see what we're looking for.We look forward to hear about further  advancements.
 Best Riggards A-Home-For-Every-Child in Israel.
 - received in 10.5.17
+***
+## Process, Methods & Tools
+we all work on personal computers , using visual studion code to work on the app , our main programming language is JavaScript and we merge the codes with pull and push commands by using the git commands and commit them , we try to commit as much as understandable to other team members for better communicate.
+***
 
+## Risk Treatment
+* Requirements changes by the client - We had some meetings. Nurit asked for some changes, we told him which are be available and which are not, so we asked him to be specific in the most important changes he need. We summarize all the changes and really did the most relevant one in the short time we had.
+* Application load - Great work with good algorithms made us achieve a great preforms.
+* Lack of knowledge of developments software - Lots of reading on internet really improve us and our knowledge with JavaScript tools on DB and Built Methods. 
+* Unfamiliarity with the development environment - Pretty the same as above.
+* Unsatisfied client - We talked to Nurit every week to be sure he likes the app. Nurit was really impressed and we become really close so we felt open to talk about every needs in the app.
+* Going off schedule - Great scheduling and lots of hours working on app would make us complete the app at the time.
+* Lower app performance as a result of operation updates - We still waiting to finish the app to see how we can deal with it, and if we need.
+***
 ## Next [Iter2-Future X](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2--Messages-Sections-and-DB-Objects) Planning
 
 ### In the next iteration we will work on: 
