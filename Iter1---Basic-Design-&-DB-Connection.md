@@ -185,11 +185,11 @@ we all work on personal computers , using visual studion code to work on the app
 ### In the next iteration we will work on: 
 #### User Stories
 
-US5 Administrator will be able to add/remove a club house.
-US6 Administrator will be able to edit user/club house.
-US7 Administrator will be able to change user permissions.
-US11 parent/teacher will be able to read personal messages.
-US14 guide will be able to send personal messages to parents.
+* US5 Administrator will be able to add/remove a club house.
+* US6 Administrator will be able to edit user/club house.
+* US7 Administrator will be able to change user permissions.
+* US11 parent/teacher will be able to read personal messages.
+* US14 guide will be able to send personal messages to parents.
 
 #### Design
 
