@@ -163,6 +163,12 @@ Best Riggards A-Home-For-Every-Child in Israel.
 
 ### In the next iteration we will work on: 
 
+#### User Stories
+
+* US10 parent will be able to watch new messages about his child's clubhouse.
+* US11 parent/teacher will be able to read personal messages.
+* US12 parent will be able to send feedback form about his child to the organization team.
+
 #### Design
 
 * Design app for each particular user.
