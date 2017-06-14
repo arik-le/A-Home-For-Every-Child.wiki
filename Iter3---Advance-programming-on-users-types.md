@@ -114,8 +114,8 @@ Author by: arik-le
 all this scenrios are checked an verified.
 ***
 ### Retrospective
-you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.firebaseapp.com/)
-**ROY CHECK IT AND IMPROVE!!!!**
+you can see our application at this moment in this [Link](https://bilyisr-242e7.firebaseapp.com/)
+
 ### planing VS Execution
 1. General Messages - in this iteration we worked on the generals messages to all clubhouse users (parents/teachers) , 
    also we added dynamicly the messages in the home page , we acomplished all we wanted to do here , still have little problems in the image function but we will finish it soon.
