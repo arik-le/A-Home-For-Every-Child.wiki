@@ -17,11 +17,13 @@
 * [Next Iteration](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#next-iter2-future-x-planning)
 ***
 ### Iteration Goals 
+In this iteration we will work on final design , lots of testing and small developments
+also one mission has entered from the previous iteration: dividing the app for users types
 
-we will put relevent to this user stories:
-- US5 Administrator will be able to add/remove a club house.
-- US15 guide will be able to send general messages to parents.
-- US8 Administrator will be able to delete messages.
+#### we will put relevent to this user stories:
+- US10 parent will be able to watch new messages about his child's clubhouse.
+- US11 parent/teacher will be able to read personal messages.
+- US12 parent will be able to send feedback form about his child to the organization team.
 
 
 #### Design
@@ -36,7 +38,7 @@ we will put relevent to this user stories:
 * social worker multi choosing for clubhouse
 * manager gets all clubhouse objects
 * testing the app extensively
-* dividing the app for users types
+
 
 ***
 ### Team Roles
@@ -53,7 +55,7 @@ links to [issues](https://github.com/arik-le/A-Home-For-Every-Child/projects/1) 
 ***
 ### Total Estimation
 
-Until 11.6.17
+Until 25.6.17
 ***
 ### Screen shots
 
