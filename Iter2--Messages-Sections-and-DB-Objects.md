@@ -165,6 +165,12 @@ adding both objects is done and working perfectly , edit user which means edit d
 2. improve the app visual apearence and make it more user friendly.
 
 ***
+
+### Lecture implementation
+we learned several things from the lecture, for example: Lecture 4 - design, we learned to make a format of what we want to acomplish from this app on the visual basic,by this format we worked and made an intial design of the app's major functions and tools. Lecture 5 - planning, we learned to plan our time more effective by sperating major assignments to little ones and because of that we could spread them to all team members , also we scheduled the entire iteration by steps we need to finish in a period of time , becasuse of all of this implementions we achived a lot and finished most of our work for this iteration.
+
+
+***
 ## Deployment 
 
 we use firebase , you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.firebaseapp.com/)
@@ -184,6 +190,7 @@ Hello to our programmers, we saw the prototype that you sended to us and the app
 Best Riggards A-Home-For-Every-Child in Israel.
 - received in 25.5.17
 ***
+
 ## Risks treatment
 
 * Application complex more then we think- deep research in stackoverflow about solutions or ask the academic staff.
