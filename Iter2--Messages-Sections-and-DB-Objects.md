@@ -198,6 +198,12 @@ Best Riggards A-Home-For-Every-Child in Israel.
 
 ### In the next iteration we will work on: 
 
+#### User Stories
+
+* US5 Administrator will be able to add/remove a club house.
+* US15 guide will be able to send general messages to parents.
+* US8 Administrator will be able to delete messages.
+
 #### Design
 
 * edit User page
