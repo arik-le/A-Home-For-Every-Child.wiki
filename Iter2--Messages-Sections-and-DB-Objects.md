@@ -14,11 +14,12 @@
 * [Retrospective](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2--Messages-Sections-and-DB-Objects#retrospective)
 * [Testing](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2--Messages-Sections-and-DB-Objects#testing)
 * [Client Feedback](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2--Messages-Sections-and-DB-Objects#feedback-from-client)
-*[Deployment](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2--Messages-Sections-and-DB-Objects#deployment)
-*[Process & Methods and Tools](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2--Messages-Sections-and-DB-Objects#process-methods--tools)
+* [Deployment](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2--Messages-Sections-and-DB-Objects#deployment)
+* [Process & Methods and Tools](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2--Messages-Sections-and-DB-Objects#process-methods--tools)
 * [Next Iteration](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2--Messages-Sections-and-DB-Objects#next-iter3-future-y-planning)
 ***
-### Iteration Goals 
+## Iteration Goals 
+This iteration is very importent - our main goals is to design the main app functions , also to connect objects to the firebase DB - our objects that will make trees in the DB - users,clubhouses.
 
 we will put relevent to this user stories:
 - US5 Administrator will be able to add/remove a club house.
@@ -43,41 +44,41 @@ we will put relevent to this user stories:
 * Add Clubhouse
 
 ***
-### Team Roles
+## Team Roles
 
 - [royok17](https://github.com/royok17) - The representative of the team who always in contact with the organization and also responsibilty to manage the schedule time of the development.
 - [gaiMaimoni](https://github.com/gaiMaimoni) - The "brain behind the scene" responsibilty of building the complexity algurithms in the system. 
 - [arik-le](https://github.com/arik-le) - The project's safety officer - responsible for checking the performance of the tasks according to the schedule and performing the tests of the system.
 - [michael-ga](https://github.com/michael-ga) - The team's design artist - responsible for everything related to the app design ,responsible also for building the application according to user convenience.
 ***
-### Task Management
+## Task Management
 
 links to [issues](https://github.com/arik-le/A-Home-For-Every-Child/projects/1) and [Project Board](https://github.com/arik-le/A-Home-For-Every-Child/projects/1)
 ***
-### Total Estimation
-
+## Total Estimation
+2 weeks
 Until 28.5.17
 ***
-### Screen shots
+## Screen shots
 
 #### before:
 ![Iter2](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/uploaded%20files/iter2.png)
 #### after:
 ![Iter2](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/uploaded%20files/iter2%20after.png)
 ***
-### Documentation
+## Documentation
 
 * [MVP](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection)
 * [ZFR](https://github.com/arik-le/A-Home-For-Every-Child/wiki/iter0-zfr)
 * [Prototype](https://github.com/arik-le/A-Home-For-Every-Child/tree/master/prototype)
 * [SDS](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds)
 ***
-### CRC Cards 
+## CRC Cards 
 
 in this iteration we will focus on User and Admin CRC Cards.
 you can see the cards in this [Link](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds#crc-cards--class-diagrams).
 ***
-### Points Summary
+## Points Summary
 
 * Add an Message section - 10 points
 * Deploy initial admin's fucionality for adding user and clubhouse - 20 points
@@ -87,7 +88,7 @@ you can see the cards in this [Link](https://github.com/arik-le/A-Home-For-Every
 
 Total : 70 points
 ***
-### Code review
+## Code review
 
 During Iteration 2 we encountered a number of small problems in: adding user to the db,adding messages to the users objects, and more ... because we are a team that usually work together, each one helped to each other in this problems.
 
@@ -97,7 +98,7 @@ In this [issue](https://github.com/arik-le/A-Home-For-Every-Child/issues/60) you
 
 Author: arik-le
 ***
-### Testing
+## Testing
 ``
 #### Scenario for testing.
 - US5 Administrator will be able to add/remove a club house.
@@ -114,7 +115,7 @@ Author: arik-le
 
 update: 27.5.17 -> all this scenrios are checked an verified.
 ***
-### Retrospective
+## Retrospective
 
 you can see the end of iteration screen shot [Here](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2--Messages-Sections-and-DB-Objects#after)
 
@@ -163,7 +164,7 @@ adding both objects is done and working perfectly , edit user which means edit d
 2. improve the app visual apearence and make it more user friendly.
 
 ***
-### Deployment 
+## Deployment 
 
 we use firebase , you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.firebaseapp.com/)
 
@@ -173,14 +174,24 @@ we use firebase , you can see our devolopment at this moment in this [Link](http
      * Password: 1
 
 ***
-### Process, Methods & Tools
+## Process, Methods & Tools
 we all work on personal computers , using visual studion code to work on the app , our main programming language is JavaScript and we merge the codes with pull and push commands by using the git commands and commit them , we try to commit as much as understandable to other team members for better communicate.
 
 ***
-### Feedback from client
+## Feedback from client
 Hello to our programmers, we saw the prototype that you sended to us and the app look really good. we really appriciate if you could add an image into the general messages section. we think that work in desighn is needed but we like the idea behind the project. we so appriciate your hard work.
 Best Riggards A-Home-For-Every-Child in Israel.
 - received in 25.5.17
+***
+## Risks treatment
+
+* Application complex more then we think- deep research in stackoverflow about solutions or ask the academic staff.
+* Lack of knowledge of developments software - Lots of reading on internet and talking with Yaacov really improve us and our knowledge with angular2. We become an experts.
+* Unsatisfied client - We talked to Nurit every week to be sure he likes the app. Nurit was really impressed and we become really close so we felt open to talk about every needs in the app.
+* Going off schedule - the Scrum master- arik organize a Great scheduling , and lots of hours working on app would make us complete the app at the time.
+
+
+***
 
 ## Next [Iter3-Future Y](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types) Planning
 
