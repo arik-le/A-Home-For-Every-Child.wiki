@@ -155,9 +155,8 @@ you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.
 ### Feedback from client
 **ROY CHECK IT AND IMPROVE!!!!**
 
-Hello to our programmers, we are very pleased to hear that you are continuing to develop the application and we greatly appreciate your investment in this project. We have seen your prototype and future planning and we think that we are in the same Thoughts and that you really succeed to see what we're looking for.We look forward to hear about further  advancements.
-Best Riggards A-Home-For-Every-Child in Israel.
-- received in 10.5.17
+Hy everyone,we saw your last email and your last updates of of the application. we are satisfied from the of the app. we like so much the idea that behind the general messages. in the section of inbox messages, if its relevant to do some feature that we will know if i allready readed the message or not ....we know that you dont have time to the form section that we spoke in our meeting but it will so appriciate if it would be in the app. we want to say thanks again about all the hours that all of you guys, worked on it.
+a home from every child - received in 2.6.17
 
 ## Next [Iter4-Feature Z](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter4---Divide-App-to-users-and-testing) Planning
 
