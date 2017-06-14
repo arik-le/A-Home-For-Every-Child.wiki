@@ -118,16 +118,18 @@ you can see our application at this moment in this [Link](https://bilyisr-242e7.
 
 ### planing VS Execution
 1. General Messages - in this iteration we worked on the generals messages to all clubhouse users (parents/teachers) , 
-   also we added dynamicly the messages in the home page , we acomplished all we wanted to do here , still have little problems in the image function but we will finish it soon.
-**ROY CHECK IT AND IMPROVE!!!!**
+   also we added dynamicly the messages in the home page , we acomplished all we wanted to do here , still have little problems in the image function but we will finish it soon. In this section we will let the managers socials workers and the guides in the organization to send all the activities in the clubhouses by upload a general messages with images to the perants and the teachers of the children.
+
 2. Initial Design
 
 * Edit User - DONE
 * Edit Clubhouse - DONE
-* Send Message- DONE
+* Send Private Message- DONE
+* Send General Message- DONE
+* Get Private Message- DONE
+* Get General Message- DONE
 * Main Page - DONE
 
-**ROY CHECK IT AND IMPROVE**
 3. Functionality 
 
 * Delete User - DONE.
@@ -135,8 +137,10 @@ you can see our application at this moment in this [Link](https://bilyisr-242e7.
 * Delete ClubHouse - DONE.
 * Edit clubhouse details - DONE. 
 * Send general message - DONE.
+* Send private message - DONE.
+* Get Private Message- DONE
+* Get General Message- DONE
 
-**ROY CHECK IT AND IMPROVE!!!!**
 4. nothing to compare with recent iteration (iteration 2)
 
 **ROY CHECK IT AND IMPROVE!!!!**
@@ -144,11 +148,11 @@ you can see our application at this moment in this [Link](https://bilyisr-242e7.
 1. accomplish the  functionality of all what we have planned.
 2. make A good base for our application that will help next iterations.
 3. figure the best practice to work with the DB as early as possible.
-**ROY CHECK IT AND IMPROVE**
+4. Division of work correctly to exact teams.
+
 #### what we need to improve
 1. better design and more unified to all app.
 2. improve our code quality and make a code quality check.
-*
 
 ***
 
