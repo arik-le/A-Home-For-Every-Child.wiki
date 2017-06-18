@@ -18,7 +18,7 @@
 * [Lecture Implemention](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#lecture-implementation)
 * [Next Iteration](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#next-iter4-feature-z-planning)
 ***
-### Iteration Goals 
+## Iteration Goals 
 
 we will put relevent to this user stories:
 - US5 Administrator will be able to add/remove a club house.
@@ -43,7 +43,7 @@ we will put relevent to this user stories:
 * delete/edit user.
 
 ***
-### Team Roles
+## Team Roles
 
 - [arik-le](https://github.com/arik-le) - Scrum Master.
 - [royok17](https://github.com/royok17) - Product owner - in charge of contact with the clients.
@@ -51,34 +51,34 @@ we will put relevent to this user stories:
 - [michael-ga](https://github.com/michael-ga) - Design architect.
 
 ***
-### Task Management
+## Task Management
 
 links to [issues](https://github.com/arik-le/A-Home-For-Every-Child/projects/1) and [Project Board](https://github.com/arik-le/A-Home-For-Every-Child/projects/1)
 ***
-### Total Estimation
+## Total Estimation
 2 weeks
 Until 11.6.17
 ***
-### Screen shots
+## Screen shots
 
 #### before:
 ![Iter3](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/uploaded%20files/iter2%20after.png)
 #### after:
 ![Iter3](https://github.com/arik-le/A-Home-For-Every-Child/blob/master/uploaded%20files/iter3%20after.png)
 ***
-### Documentation
+## Documentation
 * [Iteration 2](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter2--Messages-Sections-and-DB-Objects)
 * [MVP](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection)
 * [ZFR](https://github.com/arik-le/A-Home-For-Every-Child/wiki/iter0-zfr)
 * [Prototype](https://github.com/arik-le/A-Home-For-Every-Child/tree/master/prototype)
 * [SDS](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds)
 ***
-### CRC Cards 
+## CRC Cards 
 
 in this iteration we will focus on User and Admin CRC Cards.
 you can see the cards in this [Link](https://github.com/arik-le/A-Home-For-Every-Child/wiki/sds#crc-cards--class-diagrams).
 ***
-### Points Summary
+## Points Summary
 
 * Add an general message to main page - dynamic adding - 10 points
 * deploy images to firebase database when sending general message - 20 points
@@ -88,7 +88,7 @@ you can see the cards in this [Link](https://github.com/arik-le/A-Home-For-Every
 
 Total : 60 points
 ***
-### Code review
+## Code review
 
 During Iteration 3 we encountered a number of small problems such as: deleting users who are associated to a clubhouse when deleteting that particular clubhouse , appending messages to the main page dynamicly and more ... because we are a team that usually work together, each one helped to each other in this problems.
 
@@ -96,7 +96,7 @@ when **arik-le** was working on the upload image - he encountered a problam , af
 
 Author by: arik-le
 ***
-### Testing
+## Testing
 
 #### Scenario for testing.
 - US5 Administrator will be able to remove a club house.
@@ -115,10 +115,10 @@ Author by: arik-le
 
 update 10.6.17 ->all this scenrios are checked an verified. 
 ***
-### Retrospective
+## Retrospective
 
 
-### planing VS Execution
+#### planing VS Execution
 1. General Messages - in this iteration we worked on the generals messages to all clubhouse users (parents/teachers) , 
    also we added dynamicly the messages in the home page , we acomplished all we wanted to do here , still have little problems in the image function but we will finish it soon. In this section we will let the managers socials workers and the guides in the organization to send all the activities in the clubhouses by upload a general messages with images to the perants and the teachers of the children.
 
@@ -162,7 +162,7 @@ also we used what we learned in Lecture 6 - VCS , how to  work simultaneously on
 
 ***
 
-### Feedback from client
+## Feedback from client
 
 Hy everyone,we saw your last email and your last updates of of the application. we are satisfied from the of the app. we like so much the idea that behind the general messages. in the section of inbox messages, if its relevant to do some feature that we will know if i allready readed the message or not ....we know that you dont have time to the form section that we spoke in our meeting but it will so appriciate if it would be in the app. we want to say thanks again about all the hours that all of you guys, worked on it.
 a home from every child - received in 2.6.17
