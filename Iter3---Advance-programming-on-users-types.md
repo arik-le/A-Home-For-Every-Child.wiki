@@ -11,9 +11,11 @@
 * [CRC Cards](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#crc-cards)
 * [Points summary](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#points-summary)
 * [Code review](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#code-review)
+* [Deployment](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#deployment)
 * [Retrospective](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#retrospective)
 * [Testing](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#testing)
 * [Client Feedback](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#feedback-from-client)
+* [Lecture Implemention](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#lecture-implementation)
 * [Next Iteration](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types#next-iter4-feature-z-planning)
 ***
 ### Iteration Goals 
