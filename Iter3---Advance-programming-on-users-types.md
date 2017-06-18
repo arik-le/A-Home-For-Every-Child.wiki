@@ -54,7 +54,7 @@ we will put relevent to this user stories:
 links to [issues](https://github.com/arik-le/A-Home-For-Every-Child/projects/1) and [Project Board](https://github.com/arik-le/A-Home-For-Every-Child/projects/1)
 ***
 ### Total Estimation
-
+2 weeks
 Until 11.6.17
 ***
 ### Screen shots
@@ -111,10 +111,10 @@ Author by: arik-le
   * press delete button.
   * check if deleted from the genMessage list.
 
-all this scenrios are checked an verified.
+update 10.6.17 ->all this scenrios are checked an verified. 
 ***
 ### Retrospective
-you can see our application at this moment in this [Link](https://bilyisr-242e7.firebaseapp.com/)
+
 
 ### planing VS Execution
 1. General Messages - in this iteration we worked on the generals messages to all clubhouse users (parents/teachers) , 
@@ -143,7 +143,6 @@ you can see our application at this moment in this [Link](https://bilyisr-242e7.
 
 4. nothing to compare with recent iteration (iteration 2)
 
-**ROY CHECK IT AND IMPROVE!!!!**
 #### what was working well
 1. accomplish the  functionality of all what we have planned.
 2. make A good base for our application that will help next iterations.
@@ -154,12 +153,23 @@ you can see our application at this moment in this [Link](https://bilyisr-242e7.
 1. better design and more unified to all app.
 2. improve our code quality and make a code quality check.
 
+### Lecture implementation
+during Lecture 7 - we learn how to better combine our code with other git commands , we learned about tagging your code when finishing a meaningful milestone like this iteration .
+also we used what we learned in Lecture 6 - VCS , how to  work simultaneously on the code with several devlopers by working on different files and then combine by pushing and pulling.
+
+
 ***
 
 ### Feedback from client
 
 Hy everyone,we saw your last email and your last updates of of the application. we are satisfied from the of the app. we like so much the idea that behind the general messages. in the section of inbox messages, if its relevant to do some feature that we will know if i allready readed the message or not ....we know that you dont have time to the form section that we spoke in our meeting but it will so appriciate if it would be in the app. we want to say thanks again about all the hours that all of you guys, worked on it.
 a home from every child - received in 2.6.17
+***
+
+## Deployment
+you can see our application at this moment in this [Link](https://bilyisr-242e7.firebaseapp.com/)
+
+***
 
 ## Next [Iter4-Feature Z](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter4---Divide-App-to-users-and-testing) Planning
 
