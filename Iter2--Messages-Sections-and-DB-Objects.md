@@ -202,7 +202,7 @@ Best Riggards A-Home-For-Every-Child in Israel.
 
 ***
 
-## Next [Iter3-Future Y](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3---Advance-programming-on-users-types) Planning
+## Next [Iter3-Future Y](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter3--users-types-and-postss) Planning
 
 ### In the next iteration we will work on: 
 
