@@ -16,6 +16,9 @@
 * [Client Feedback](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#feedback-from-client)
 * [Next Iteration](https://github.com/arik-le/A-Home-For-Every-Child/wiki/Iter1---Basic-Design-&-DB-Connection#next-iter2-future-x-planning)
 ***
+
+https://github.com/jce-il/se-class-materials/blob/master/docs/instructions/team/proj6-iterations.md#3-סקר-שיפורי-קוד--refactoring
+
 ### Iteration Goals 
 In this iteration we will work on final design , lots of testing and small developments
 also one mission has entered from the previous iteration: dividing the app for users types
