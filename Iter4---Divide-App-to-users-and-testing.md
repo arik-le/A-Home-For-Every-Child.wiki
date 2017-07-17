@@ -118,11 +118,11 @@ all this scenrios are checked an verified.
 ***
 ### Retrospective
 you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.firebaseapp.com/)
-**ROY CHECK IT AND IMPROVE!!!!**
+
 ### planing VS Execution
 1. General Messages - in this iteration we worked on the generals messages to all clubhouse users (parents/teachers) , 
    also we added dynamicly the messages in the home page , we acomplished all we wanted to do here , still have little problems in the image function but we will finish it soon.
-**ROY CHECK IT AND IMPROVE!!!!**
+
 2. Initial Design
 
 * Edit User - DONE
@@ -139,15 +139,15 @@ you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.
 * Edit clubhouse details - DONE. 
 * Send general message - DONE.
 
-**ROY CHECK IT AND IMPROVE!!!!**
+
 4. nothing to compare with recent iteration (iteration 2)
 
-**ROY CHECK IT AND IMPROVE!!!!**
+
 #### what was working well
 1. accomplish the  functionality of all what we have planned.
 2. make A good base for our application that will help next iterations.
 3. figure the best practice to work with the DB as early as possible.
-**ROY CHECK IT AND IMPROVE**
+
 #### what we need to improve
 1. better design and more unified to all app.
 2. improve our code quality and make a code quality check.
@@ -156,11 +156,12 @@ you can see our devolopment at this moment in this [Link](https://bilyisr-242e7.
 ***
 
 ### Feedback from client
-**ROY CHECK IT AND IMPROVE!!!!**
+
 Hello to our programmers, we are very pleased to hear that you are continuing to develop the application and we greatly appreciate your investment in this project. We have seen your prototype and future planning and we think that we are in the same Thoughts and that you really succeed to see what we're looking for.We look forward to hear about further  advancements.
 Best Riggards A-Home-For-Every-Child in Israel.
 - received in 10.5.17
 
-**FINISHHHHH !!**
 
-## Security !!!!
+
+## Security 
+firebase autentication for user login , password less then 6 are not exepteble.
